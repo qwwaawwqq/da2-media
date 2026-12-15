@@ -3,21 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>PawSoul Theater 🐾 毛孩爆笑劇場 — 15s Soul-Animal Quiz • Cozy Picks • Media Kit</title>
-<meta name="description" content="PawSoul Theater (@jiucaimiao.tw) — 15-second interactive bilingual Soul-Animal Quiz with 1080x1920 IG Story card generator, curated cozy pet picks, LINE stickers, and Sponsor & B2B Media Kit.">
+<title>PawSoul Theater 🐾 毛孩爆笑劇場 — 15s Quiz • Free Wallpapers • Custom Pet Star • B2B Pet Reels</title>
+<meta name="description" content="PawSoul Theater (@jiucaimiao.tw) — 15-second bilingual Soul-Animal Quiz with free 1080x1920 IG Story & Phone Wallpaper downloads, Custom Pet Star digital packs, B2B AI Pet Reels Studio, cozy picks & Media Kit.">
 <meta property="og:title" content="PawSoul Theater 🐾 毛孩爆笑劇場">
-<meta property="og:description" content="Take the 15s Soul-Animal Quiz, grab your 1080x1920 IG Story card, browse cozy picks & explore brand partnerships.">
+<meta property="og:description" content="Take the 15s Soul-Animal Quiz, download your free 1080x1920 wallpaper, turn your pet into a PawSoul star, or book a 2-week B2B AI Pet Reels Pilot.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#120F0D">
 <style>
 :root{
   --bg:#110E0C;
-  --bg-deep:#0B0908;
-  --surface:rgba(33,27,23,0.74);
-  --surface-strong:rgba(44,36,30,0.88);
+  --surface:rgba(33,27,23,0.76);
+  --surface-strong:rgba(44,36,30,0.90);
   --surface-soft:rgba(255,237,218,0.055);
   --border:rgba(255,232,208,0.12);
-  --border-strong:rgba(245,166,75,0.38);
+  --border-strong:rgba(245,166,75,0.42);
   --text:#FAF5EE;
   --text-2:#CBBFB3;
   --text-3:#95877A;
@@ -36,6 +35,7 @@
   --font-body:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang TC","Microsoft JhengHei","Segoe UI",sans-serif;
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
 html,body{margin:0;padding:0;min-height:100%;background:var(--bg);color:var(--text);font-family:var(--font-body);line-height:1.55;-webkit-font-smoothing:antialiased}
 body{
   background:
@@ -47,29 +47,28 @@ body{
 }
 a{color:inherit;text-decoration:none}
 button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+input{font-family:inherit}
 
 /* Language Visibility Rules */
 html[data-mode="en"] .t-zh{display:none!important}
 html[data-mode="zh"] .t-en{display:none!important}
-html[data-mode="bi"] .t-en{display:inline}
-html[data-mode="bi"] .t-zh{display:inline}
-.bi-stack{display:flex;flex-direction:column;gap:2px}
+html[data-mode="bi"] .t-en,html[data-mode="bi"] .t-zh{display:inline}
 html[data-mode="bi"] .bi-sep{display:inline;opacity:0.45;margin:0 5px}
 html[data-mode="en"] .bi-sep,html[data-mode="zh"] .bi-sep{display:none!important}
 html[data-mode="bi"] .t-sub-zh{display:block;font-size:0.86em;color:var(--text-2);font-weight:500;margin-top:2px}
 html[data-mode="zh"] .t-sub-zh{display:block;font-size:1em;color:inherit;font-weight:inherit;margin-top:0}
 html[data-mode="en"] .t-sub-zh{display:none!important}
 
-/* Sticky Top Navigation */
+/* Sticky Topbar + Anchor Pills */
 .topbar{
-  position:sticky;top:0;z-index:50;
+  position:sticky;top:0;z-index:60;
   backdrop-filter:blur(22px) saturate(145%);
   -webkit-backdrop-filter:blur(22px) saturate(145%);
-  background:rgba(19,15,13,0.78);
+  background:rgba(19,15,13,0.84);
   border-bottom:1px solid var(--border);
 }
 .topbar-inner{
-  max-width:1060px;margin:0 auto;padding:11px 16px;
+  max-width:1060px;margin:0 auto;padding:10px 16px 8px;
   display:flex;align-items:center;justify-content:space-between;gap:12px;
 }
 .brand-chip{display:flex;align-items:center;gap:10px;min-width:0}
@@ -83,7 +82,6 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
   white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
 }
 .brand-handle{font-size:11.5px;color:var(--text-3);display:block;line-height:1.1}
-
 .lang-seg{
   display:inline-flex;padding:3px;border-radius:var(--radius-pill);
   background:rgba(255,237,218,0.07);border:1px solid var(--border);flex:0 0 auto;
@@ -97,13 +95,35 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
   box-shadow:0 3px 12px rgba(245,166,75,0.32);
 }
 
-/* Page Container */
-.shell{max-width:1060px;margin:0 auto;padding:18px 16px 68px}
+.anchor-bar{
+  max-width:1060px;margin:0 auto;padding:0 16px 10px;
+  display:flex;align-items:center;gap:7px;overflow-x:auto;
+  scrollbar-width:none;-ms-overflow-style:none;
+}
+.anchor-bar::-webkit-scrollbar{display:none}
+.anchor-pill{
+  flex:0 0 auto;display:inline-flex;align-items:center;gap:5px;
+  padding:7px 12px;border-radius:var(--radius-pill);
+  background:rgba(255,237,218,0.055);border:1px solid var(--border);
+  font-size:12.5px;font-weight:700;color:var(--text-2);white-space:nowrap;
+  transition:all 0.18s ease;
+}
+.anchor-pill:hover{color:var(--text);border-color:rgba(245,166,75,0.36);background:rgba(245,166,75,0.10)}
+.anchor-pill.active{
+  background:linear-gradient(135deg,rgba(245,166,75,0.24),rgba(240,124,74,0.18));
+  border-color:rgba(245,166,75,0.52);color:var(--text);
+  box-shadow:0 4px 14px rgba(245,166,75,0.18);
+}
+
+/* Page Container & Sections */
+.shell{max-width:1060px;margin:0 auto;padding:18px 16px 72px}
+.hub-section{scroll-margin-top:116px;margin-top:26px}
+.hub-section:first-of-type{margin-top:20px}
 
 /* Editorial Hero */
 .hero{
   position:relative;overflow:hidden;
-  background:linear-gradient(155deg,rgba(45,36,30,0.82),rgba(27,22,19,0.86));
+  background:linear-gradient(155deg,rgba(45,36,30,0.84),rgba(27,22,19,0.88));
   border:1px solid var(--border);border-radius:var(--radius-xl);
   padding:22px 20px 20px;box-shadow:var(--shadow);
   backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
@@ -114,7 +134,7 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
 }
 .hero-grid{position:relative;display:grid;gap:18px;align-items:center}
 @media(min-width:820px){
-  .hero{padding:30px 32px}
+  .hero{padding:28px 32px}
   .hero-grid{grid-template-columns:1.35fr 0.95fr;gap:28px}
 }
 .live-pill{
@@ -135,30 +155,32 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
   display:block;font-size:clamp(17px,2.8vw,22px);font-weight:700;
   color:var(--amber);margin-top:4px;
 }
-.hero-tone{
-  margin:10px 0 0;font-size:13.5px;color:var(--text-2);font-weight:500;
-}
-.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.hero-tone{margin:10px 0 0;font-size:13.5px;color:var(--text-2);font-weight:500}
+.hero-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}
 .btn-primary{
   display:inline-flex;align-items:center;justify-content:center;gap:8px;
-  padding:11px 18px;border-radius:var(--radius-pill);font-weight:700;font-size:14px;
+  padding:11px 18px;border-radius:var(--radius-pill);font-weight:700;font-size:13.5px;
   background:linear-gradient(135deg,#F6B059,#ED8546);color:#1B120B;
   box-shadow:0 10px 26px rgba(245,166,75,0.28);transition:transform 0.16s ease,box-shadow 0.16s ease;
 }
 .btn-primary:hover{transform:translateY(-1px);box-shadow:0 14px 30px rgba(245,166,75,0.36)}
-.btn-primary:active{transform:translateY(0)}
+.btn-sage{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:11px 17px;border-radius:var(--radius-pill);font-weight:700;font-size:13.5px;
+  background:linear-gradient(135deg,#8DD0AE,#66B28E);color:#0E1B14;
+  box-shadow:0 10px 24px rgba(123,191,158,0.24);transition:transform 0.16s ease,box-shadow 0.16s ease;
+}
+.btn-sage:hover{transform:translateY(-1px);box-shadow:0 14px 28px rgba(123,191,158,0.34)}
 .btn-glass{
   display:inline-flex;align-items:center;justify-content:center;gap:8px;
-  padding:11px 16px;border-radius:var(--radius-pill);font-weight:600;font-size:13.5px;
+  padding:10px 15px;border-radius:var(--radius-pill);font-weight:600;font-size:13px;
   background:rgba(255,237,218,0.08);border:1px solid var(--border);color:var(--text);
   transition:background 0.16s ease,border-color 0.16s ease;
 }
-.btn-glass:hover{background:rgba(255,237,218,0.14);border-color:rgba(255,232,208,0.24)}
+.btn-glass:hover{background:rgba(255,237,218,0.14);border-color:rgba(255,232,208,0.26)}
 
-/* Cast Showcase Row inside Hero */
-.cast-strip{
-  display:grid;grid-template-columns:repeat(4,1fr);gap:10px;
-}
+/* Cast Showcase */
+.cast-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
 .cast-mini{
   background:rgba(255,238,220,0.045);border:1px solid var(--border);
   border-radius:18px;padding:10px 6px 9px;text-align:center;
@@ -169,43 +191,17 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
 .cast-mini-name{font-family:var(--font-display);font-size:12.5px;font-weight:800;line-height:1.15;color:var(--text)}
 .cast-mini-sub{font-size:11.5px;color:var(--amber);font-weight:700;display:block;margin-top:2px;line-height:1.15}
 
-/* Main 3-Tab Bar */
-.tabs-wrap{
-  margin:18px 0 18px;position:sticky;top:58px;z-index:40;
-}
-.tabs{
-  display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:6px;
-  border-radius:20px;background:rgba(25,20,17,0.86);
-  border:1px solid var(--border);
-  backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
-  box-shadow:0 12px 30px rgba(0,0,0,0.32);
-}
-.tab-btn{
-  padding:11px 8px;border-radius:14px;font-size:13px;font-weight:700;
-  color:var(--text-2);display:flex;flex-direction:column;align-items:center;justify-content:center;
-  gap:2px;text-align:center;transition:all 0.2s ease;line-height:1.2;
-}
-@media(min-width:680px){
-  .tab-btn{flex-direction:row;gap:7px;font-size:14px;padding:12px 14px}
-}
-.tab-btn:hover{color:var(--text);background:rgba(255,237,218,0.05)}
-.tab-btn.active{
-  background:linear-gradient(135deg,rgba(245,166,75,0.22),rgba(240,124,74,0.16));
-  border:1px solid rgba(245,166,75,0.42);color:var(--text);
-  box-shadow:inset 0 1px 0 rgba(255,244,230,0.14);
-}
-.tab-panel{display:none;animation:fadeUp 0.24s ease}
-.tab-panel.active{display:block}
-@keyframes fadeUp{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
-
-/* Generic Frosted Card */
+/* Frosted Card & Headings */
 .card{
   background:var(--surface);border:1px solid var(--border);
   border-radius:var(--radius-xl);padding:20px;box-shadow:var(--shadow);
   backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
 }
 @media(min-width:760px){.card{padding:26px}}
-
+.card-accent{
+  background:linear-gradient(155deg,rgba(245,166,75,0.11),rgba(33,27,23,0.88) 54%);
+  border:1px solid rgba(245,166,75,0.30);
+}
 .section-kicker{
   display:block;font-size:11.5px;font-weight:700;
   text-transform:uppercase;letter-spacing:0.07em;color:var(--amber);margin-bottom:6px;line-height:1.45;
@@ -216,33 +212,17 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
 }
 .section-desc{margin:8px 0 0;color:var(--text-2);font-size:14px}
 
-/* ================= TAB 1: QUIZ ================= */
-.quiz-head{
-  display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:14px;
-}
+/* ================= SECTION 1: QUIZ + WALLPAPER + VIP OPT-IN ================= */
+.quiz-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:14px}
 .quiz-step-pill{
   padding:6px 13px;border-radius:var(--radius-pill);background:var(--amber-soft);
   border:1px solid rgba(245,166,75,0.34);color:var(--amber);
-  font-size:12.5px;font-weight:800;font-variant-numeric:tabular-nums;
-  white-space:nowrap;flex:0 0 auto;margin-top:2px;
+  font-size:12.5px;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap;flex:0 0 auto;margin-top:2px;
 }
-.progress-track{
-  width:100%;height:7px;border-radius:var(--radius-pill);
-  background:rgba(255,237,218,0.09);overflow:hidden;margin-bottom:20px;
-}
-.progress-fill{
-  height:100%;border-radius:var(--radius-pill);
-  background:linear-gradient(90deg,#F2C94C,#F5A64B,#F07C4A);
-  transition:width 0.3s cubic-bezier(.22,1,.36,1);
-}
-.quiz-q-tag{
-  font-size:12px;font-weight:700;color:var(--amber);letter-spacing:0.06em;
-  text-transform:uppercase;margin-bottom:6px;
-}
-.quiz-q-title{
-  margin:0 0 18px;font-family:var(--font-display);font-size:clamp(20px,3.2vw,26px);
-  line-height:1.28;
-}
+.progress-track{width:100%;height:7px;border-radius:var(--radius-pill);background:rgba(255,237,218,0.09);overflow:hidden;margin-bottom:20px}
+.progress-fill{height:100%;border-radius:var(--radius-pill);background:linear-gradient(90deg,#F2C94C,#F5A64B,#F07C4A);transition:width 0.3s cubic-bezier(.22,1,.36,1)}
+.quiz-q-tag{font-size:12px;font-weight:700;color:var(--amber);letter-spacing:0.06em;text-transform:uppercase;margin-bottom:6px}
+.quiz-q-title{margin:0 0 18px;font-family:var(--font-display);font-size:clamp(20px,3.2vw,26px);line-height:1.28}
 .quiz-options{display:grid;gap:11px}
 @media(min-width:740px){.quiz-options{grid-template-columns:1fr 1fr;gap:13px}}
 .opt-btn{
@@ -250,92 +230,154 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
   background:rgba(255,238,220,0.045);border:1px solid var(--border);
   display:flex;align-items:flex-start;gap:12px;transition:all 0.16s ease;
 }
-.opt-btn:hover{
-  background:rgba(245,166,75,0.12);border-color:rgba(245,166,75,0.48);
-  transform:translateY(-1px);
-}
-.opt-btn.selected{
-  background:rgba(245,166,75,0.18);border-color:var(--amber);
-}
+.opt-btn:hover{background:rgba(245,166,75,0.12);border-color:rgba(245,166,75,0.48);transform:translateY(-1px)}
+.opt-btn.selected{background:rgba(245,166,75,0.18);border-color:var(--amber)}
 .opt-key{
   width:28px;height:28px;border-radius:10px;flex:0 0 auto;
   background:rgba(255,237,218,0.09);color:var(--amber);
-  font-family:var(--font-display);font-weight:800;font-size:13px;
-  display:grid;place-items:center;margin-top:1px;
+  font-family:var(--font-display);font-weight:800;font-size:13px;display:grid;place-items:center;margin-top:1px;
 }
 .opt-text{font-size:14.5px;font-weight:600;line-height:1.4;color:var(--text)}
-.quiz-foot{
-  margin-top:18px;display:flex;align-items:center;justify-content:space-between;gap:10px;
-  font-size:12.5px;color:var(--text-3);
-}
-.btn-back{
-  padding:8px 14px;border-radius:var(--radius-pill);background:rgba(255,237,218,0.07);
-  border:1px solid var(--border);font-size:13px;font-weight:600;color:var(--text-2);
-}
+.quiz-foot{margin-top:18px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:12.5px;color:var(--text-3)}
+.btn-back{padding:8px 14px;border-radius:var(--radius-pill);background:rgba(255,237,218,0.07);border:1px solid var(--border);font-size:13px;font-weight:600;color:var(--text-2)}
 .btn-back:hover{color:var(--text);background:rgba(255,237,218,0.13)}
 
-/* Quiz Result View */
 .result-grid{display:grid;gap:22px;align-items:start}
 @media(min-width:860px){.result-grid{grid-template-columns:1.25fr 0.75fr;gap:28px}}
-.result-hero{
-  display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:16px;
-}
+.result-hero{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:16px}
 .result-avatar-ring{
-  width:104px;height:104px;border-radius:30px;flex:0 0 auto;
+  width:100px;height:100px;border-radius:28px;flex:0 0 auto;
   display:grid;place-items:center;border:2px solid var(--border-strong);
   background:radial-gradient(circle at 30% 25%,rgba(255,244,230,0.16),rgba(34,27,23,0.9));
   box-shadow:0 14px 36px rgba(0,0,0,0.38);
 }
-.result-avatar-ring svg{width:88px;height:88px}
-.result-badge{
-  display:inline-block;padding:4px 11px;border-radius:var(--radius-pill);
-  font-size:11.5px;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;
-  background:var(--amber-soft);color:var(--amber);margin-bottom:6px;
-}
-.result-name{
-  margin:0;font-family:var(--font-display);font-size:clamp(26px,4vw,34px);line-height:1.15;
-}
+.result-avatar-ring svg{width:84px;height:84px}
+.result-badge{display:inline-block;padding:4px 11px;border-radius:var(--radius-pill);font-size:11.5px;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;background:var(--amber-soft);color:var(--amber);margin-bottom:6px}
+.result-name{margin:0;font-family:var(--font-display);font-size:clamp(25px,4vw,33px);line-height:1.15}
 .result-arch{margin:4px 0 0;font-size:14.5px;font-weight:600;color:var(--amber)}
-.diagnosis-box{
-  padding:16px 18px;border-radius:18px;background:rgba(255,238,220,0.055);
-  border:1px solid var(--border);font-size:14.5px;line-height:1.6;margin-bottom:18px;
-}
-.stats-list{display:grid;gap:12px;margin-bottom:18px}
-.stat-row-head{
-  display:flex;justify-content:space-between;align-items:baseline;
-  font-size:13px;font-weight:600;margin-bottom:5px;
-}
+.diagnosis-box{padding:15px 17px;border-radius:18px;background:rgba(255,238,220,0.055);border:1px solid var(--border);font-size:14px;line-height:1.6;margin-bottom:16px}
+.stats-list{display:grid;gap:11px;margin-bottom:16px}
+.stat-row-head{display:flex;justify-content:space-between;align-items:baseline;font-size:13px;font-weight:600;margin-bottom:4px}
 .stat-val{font-variant-numeric:tabular-nums;font-weight:800;color:var(--amber)}
-.stat-bar{
-  height:9px;border-radius:var(--radius-pill);background:rgba(255,237,218,0.09);overflow:hidden;
-}
-.stat-fill{
-  height:100%;border-radius:var(--radius-pill);
-  background:linear-gradient(90deg,#F5A64B,#F2C94C);
-}
+.stat-bar{height:9px;border-radius:var(--radius-pill);background:rgba(255,237,218,0.09);overflow:hidden}
+.stat-fill{height:100%;border-radius:var(--radius-pill)}
 .bestie-box{
   display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;
-  padding:14px 16px;border-radius:18px;
+  padding:13px 15px;border-radius:18px;
   background:linear-gradient(135deg,rgba(123,191,158,0.12),rgba(245,166,75,0.11));
-  border:1px solid rgba(123,191,158,0.32);margin-bottom:18px;
+  border:1px solid rgba(123,191,158,0.32);margin-bottom:16px;
 }
 .bestie-left{display:flex;align-items:center;gap:11px}
-.bestie-left svg{width:42px;height:42px;flex:0 0 auto}
-.result-actions{display:flex;flex-wrap:wrap;gap:10px}
+.bestie-left svg{width:40px;height:40px;flex:0 0 auto}
+.result-actions{display:flex;flex-wrap:wrap;gap:9px}
 
-.story-preview-panel{
-  background:rgba(16,13,11,0.72);border:1px solid var(--border);
-  border-radius:22px;padding:16px;text-align:center;
-}
+.story-preview-panel{background:rgba(16,13,11,0.74);border:1px solid var(--border);border-radius:22px;padding:15px;text-align:center}
+.preview-toggle{display:inline-flex;padding:3px;border-radius:var(--radius-pill);background:rgba(255,237,218,0.07);border:1px solid var(--border);margin-bottom:11px}
+.preview-btn{padding:5px 11px;border-radius:var(--radius-pill);font-size:11.5px;font-weight:700;color:var(--text-2);transition:all 0.16s ease}
+.preview-btn.active{background:var(--amber);color:#1A120B}
 .story-preview-frame{
-  width:100%;max-width:250px;aspect-ratio:9/16;margin:0 auto 12px;
+  width:100%;max-width:244px;aspect-ratio:9/16;margin:0 auto 11px;
   border-radius:18px;overflow:hidden;border:1px solid rgba(255,236,214,0.18);
   box-shadow:0 18px 42px rgba(0,0,0,0.52);background:#16120F;
 }
 .story-preview-frame img{width:100%;height:100%;object-fit:cover;display:block}
 .story-hint{font-size:12px;color:var(--text-3);margin:0}
 
-/* ================= TAB 2: COZY PICKS & STICKERS ================= */
+/* VIP Opt-In Card */
+.vip-optin-card{
+  margin-top:20px;padding:18px;border-radius:22px;
+  background:linear-gradient(140deg,rgba(123,191,158,0.14),rgba(245,166,75,0.10),rgba(24,19,16,0.92));
+  border:1px solid rgba(123,191,158,0.36);
+}
+.vip-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;align-items:center}
+.text-input{
+  flex:1 1 220px;min-width:0;padding:11px 14px;border-radius:14px;
+  background:rgba(14,11,9,0.74);border:1px solid var(--border);color:var(--text);font-size:13.5px;
+  outline:none;transition:border-color 0.16s ease;
+}
+.text-input:focus{border-color:var(--amber)}
+.text-input::placeholder{color:var(--text-3)}
+.vip-unlocked-bar{
+  margin-top:12px;padding:13px 15px;border-radius:16px;
+  background:rgba(16,24,20,0.78);border:1px solid rgba(123,191,158,0.42);
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;
+}
+.vip-code-pill{
+  display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:10px;
+  background:rgba(242,201,76,0.18);border:1px dashed var(--gold);color:var(--gold);
+  font-family:var(--font-display);font-weight:800;font-size:14px;letter-spacing:0.06em;
+}
+
+/* ================= SECTION 2: CUSTOM PET PAWSOUL STAR ================= */
+.dual-pkg-grid{display:grid;gap:14px;margin:18px 0}
+@media(min-width:740px){.dual-pkg-grid{grid-template-columns:1fr 1fr;gap:16px}}
+.select-card{
+  text-align:left;width:100%;background:rgba(22,18,15,0.76);border:1.5px solid var(--border);
+  border-radius:22px;padding:18px;display:flex;flex-direction:column;justify-content:space-between;gap:12px;
+  transition:all 0.18s ease;
+}
+.select-card:hover{border-color:rgba(245,166,75,0.44);transform:translateY(-1px)}
+.select-card.active{
+  background:linear-gradient(155deg,rgba(245,166,75,0.17),rgba(34,27,23,0.92) 62%);
+  border-color:var(--amber);box-shadow:0 16px 38px rgba(245,166,75,0.14);
+}
+.select-card-head{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.select-indicator{
+  width:22px;height:22px;border-radius:50%;border:2px solid var(--border-strong);
+  display:grid;place-items:center;font-size:12px;font-weight:900;color:#1A120B;flex:0 0 auto;
+}
+.select-card.active .select-indicator{background:var(--amber);border-color:var(--amber)}
+
+.cfg-grid{display:grid;gap:16px;margin-top:16px}
+@media(min-width:860px){.cfg-grid{grid-template-columns:1.1fr 0.9fr;gap:20px;align-items:start}}
+.opt-group{margin-bottom:13px}
+.opt-group-label{font-size:12px;font-weight:800;color:var(--amber);letter-spacing:0.05em;text-transform:uppercase;margin-bottom:7px;display:block}
+.chip-row{display:flex;flex-wrap:wrap;gap:8px}
+.chip-btn{
+  padding:8px 13px;border-radius:var(--radius-pill);font-size:12.5px;font-weight:700;
+  background:rgba(255,237,218,0.06);border:1px solid var(--border);color:var(--text-2);
+  transition:all 0.16s ease;
+}
+.chip-btn:hover{border-color:rgba(245,166,75,0.4);color:var(--text)}
+.chip-btn.active{background:var(--amber);color:#1B120B;border-color:var(--amber);box-shadow:0 4px 14px rgba(245,166,75,0.28)}
+
+.brief-box{
+  background:rgba(15,12,10,0.78);border:1px solid rgba(245,166,75,0.28);
+  border-radius:20px;padding:16px;
+}
+.brief-pre{
+  margin:10px 0 14px;padding:12px 13px;border-radius:14px;
+  background:rgba(255,238,220,0.045);border:1px solid rgba(255,232,208,0.09);
+  font-family:var(--font-body);font-size:13px;line-height:1.55;color:var(--text);
+  white-space:pre-wrap;word-break:break-word;
+}
+
+/* ================= SECTION 3: B2B AI PET REELS STUDIO ================= */
+.studio-head{display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.plan-grid-3{display:grid;gap:14px;margin:18px 0}
+@media(min-width:860px){.plan-grid-3{grid-template-columns:repeat(3,1fr);gap:15px}}
+
+.calc-panel{
+  background:rgba(16,13,11,0.78);border:1px solid rgba(245,166,75,0.34);
+  border-radius:24px;padding:18px;margin-top:6px;
+}
+@media(min-width:760px){.calc-panel{padding:22px}}
+.calc-bars{display:grid;gap:11px;margin:14px 0 18px}
+.calc-bar-head{display:flex;justify-content:space-between;align-items:baseline;font-size:13px;font-weight:700;margin-bottom:5px}
+.calc-track{height:12px;border-radius:var(--radius-pill);background:rgba(255,237,218,0.08);overflow:hidden}
+.calc-fill-muted{height:100%;border-radius:var(--radius-pill);background:rgba(203,191,179,0.34)}
+.calc-fill-hero{height:100%;border-radius:var(--radius-pill);background:linear-gradient(90deg,#7BBF9E,#F5A64B);transition:width 0.3s ease}
+.calc-metrics{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:16px}
+@media(min-width:760px){.calc-metrics{grid-template-columns:repeat(4,1fr);gap:12px}}
+.calc-tile{
+  background:rgba(255,238,220,0.045);border:1px solid var(--border);
+  border-radius:16px;padding:12px 13px;
+}
+.calc-tile-val{font-family:var(--font-display);font-size:clamp(18px,2.5vw,23px);font-weight:800;color:var(--gold);font-variant-numeric:tabular-nums;line-height:1.2}
+.calc-tile-val.sage{color:#9CE2BE}
+.calc-tile-lbl{font-size:11.5px;color:var(--text-2);margin-top:4px;line-height:1.3}
+
+/* ================= SECTION 4: SHOP & STICKERS ================= */
 .sticker-hero{
   background:linear-gradient(145deg,rgba(245,166,75,0.15),rgba(38,30,25,0.88) 58%);
   border:1px solid rgba(245,166,75,0.34);border-radius:var(--radius-xl);
@@ -346,33 +388,15 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
 .sticker-samples{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
 @media(min-width:520px){.sticker-samples{grid-template-columns:repeat(4,1fr)}}
 @media(min-width:820px){.sticker-samples{grid-template-columns:repeat(2,1fr)}}
-.sticker-tile{
-  background:rgba(20,16,14,0.74);border:1px solid var(--border);
-  border-radius:18px;padding:12px 10px;text-align:center;
-}
-.sticker-tile svg{width:58px;height:58px;display:block;margin:0 auto 6px}
-.sticker-cap{
-  display:inline-block;padding:4px 9px;border-radius:10px;
-  background:rgba(255,245,235,0.1);font-size:11.5px;font-weight:700;color:var(--text);
-}
-.region-bar{
-  display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;
-  margin:22px 0 16px;
-}
-.region-pills{
-  display:inline-flex;padding:4px;border-radius:var(--radius-pill);
-  background:rgba(255,237,218,0.065);border:1px solid var(--border);
-}
-.region-btn{
-  padding:9px 15px;border-radius:var(--radius-pill);font-size:13px;font-weight:700;
-  color:var(--text-2);transition:all 0.18s ease;
-}
-.region-btn.active{
-  background:linear-gradient(135deg,#F5A64B,#EC8F43);color:#1A120B;
-  box-shadow:0 4px 14px rgba(245,166,75,0.3);
-}
+.sticker-tile{background:rgba(20,16,14,0.74);border:1px solid var(--border);border-radius:18px;padding:12px 10px;text-align:center}
+.sticker-tile svg{width:56px;height:56px;display:block;margin:0 auto 6px}
+.sticker-cap{display:inline-block;padding:4px 9px;border-radius:10px;background:rgba(255,245,235,0.1);font-size:11.5px;font-weight:700;color:var(--text)}
+.region-bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin:20px 0 14px}
+.region-pills{display:inline-flex;padding:4px;border-radius:var(--radius-pill);background:rgba(255,237,218,0.065);border:1px solid var(--border)}
+.region-btn{padding:8px 14px;border-radius:var(--radius-pill);font-size:12.5px;font-weight:700;color:var(--text-2);transition:all 0.18s ease}
+.region-btn.active{background:linear-gradient(135deg,#F5A64B,#EC8F43);color:#1A120B;box-shadow:0 4px 14px rgba(245,166,75,0.3)}
 .picks-grid{display:grid;gap:14px}
-@media(min-width:720px){.picks-grid{grid-template-columns:repeat(2,1fr);gap:16px}}
+@media(min-width:720px){.picks-grid{grid-template-columns:repeat(2,1fr);gap:15px}}
 .pick-card{
   background:var(--surface);border:1px solid var(--border);border-radius:22px;
   padding:18px;display:flex;flex-direction:column;justify-content:space-between;gap:14px;
@@ -380,118 +404,72 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
 }
 .pick-card:hover{transform:translateY(-2px);border-color:rgba(245,166,75,0.42)}
 .pick-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
-.pick-icon{
-  width:46px;height:46px;border-radius:14px;flex:0 0 auto;
-  background:rgba(245,166,75,0.12);border:1px solid rgba(245,166,75,0.24);
-  display:grid;place-items:center;color:var(--amber);
-}
-.pick-badge{
-  padding:4px 10px;border-radius:var(--radius-pill);font-size:11.5px;font-weight:700;
-  background:rgba(255,237,218,0.08);border:1px solid var(--border);color:var(--text-2);
-}
+.pick-icon{width:44px;height:44px;border-radius:14px;flex:0 0 auto;background:rgba(245,166,75,0.12);border:1px solid rgba(245,166,75,0.24);display:grid;place-items:center;color:var(--amber)}
+.pick-badge{padding:4px 10px;border-radius:var(--radius-pill);font-size:11.5px;font-weight:700;background:rgba(255,237,218,0.08);border:1px solid var(--border);color:var(--text-2)}
 .pick-title{margin:10px 0 4px;font-family:var(--font-display);font-size:17px;line-height:1.28}
 .pick-blurb{margin:0;font-size:13.5px;color:var(--text-2)}
-.pick-foot{
-  display:flex;align-items:center;justify-content:space-between;gap:10px;
-  padding-top:12px;border-top:1px solid rgba(255,232,208,0.08);
-}
+.pick-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:12px;border-top:1px solid rgba(255,232,208,0.08)}
 .pick-price{font-family:var(--font-display);font-weight:800;font-size:15px;color:var(--gold);font-variant-numeric:tabular-nums}
-.pick-cta{
-  padding:9px 14px;border-radius:var(--radius-pill);font-size:12.5px;font-weight:700;
-  background:rgba(245,166,75,0.16);border:1px solid rgba(245,166,75,0.4);color:#FFE2BC;
-  transition:background 0.16s ease,color 0.16s ease;
-}
+.pick-cta{padding:9px 14px;border-radius:var(--radius-pill);font-size:12.5px;font-weight:700;background:rgba(245,166,75,0.16);border:1px solid rgba(245,166,75,0.4);color:#FFE2BC;transition:background 0.16s ease,color 0.16s ease}
 .pick-cta:hover{background:var(--amber);color:#1A120B}
-.disclosure{
-  margin-top:16px;padding:12px 15px;border-radius:14px;
-  background:rgba(255,237,218,0.035);border:1px solid rgba(255,232,208,0.08);
-  font-size:12px;color:var(--text-3);text-align:center;
-}
+.disclosure{margin-top:14px;padding:12px 15px;border-radius:14px;background:rgba(255,237,218,0.035);border:1px solid rgba(255,232,208,0.08);font-size:12px;color:var(--text-3);text-align:center}
 
-/* ================= TAB 3: SPONSOR & B2B MEDIA KIT ================= */
+/* ================= SECTION 5: MEDIA KIT ================= */
 .kpi-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:18px 0}
 @media(min-width:820px){.kpi-grid{grid-template-columns:repeat(4,1fr);gap:14px}}
-.kpi-card{
-  background:var(--surface);border:1px solid var(--border);border-radius:20px;
-  padding:16px 15px;position:relative;overflow:hidden;
-}
-.kpi-val{
-  font-family:var(--font-display);font-size:clamp(22px,3.2vw,28px);font-weight:800;
-  color:var(--text);font-variant-numeric:tabular-nums;line-height:1.15;
-}
+.kpi-card{background:rgba(255,238,220,0.04);border:1px solid var(--border);border-radius:20px;padding:15px}
+.kpi-val{font-family:var(--font-display);font-size:clamp(22px,3.2vw,28px);font-weight:800;color:var(--text);font-variant-numeric:tabular-nums;line-height:1.15}
 .kpi-val.accent{color:var(--amber)}
-.kpi-label{margin-top:6px;font-size:12.5px;color:var(--text-2);line-height:1.35}
+.kpi-label{margin-top:5px;font-size:12.5px;color:var(--text-2);line-height:1.35}
 .verified-strip{
   display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;
   padding:11px 16px;border-radius:16px;background:var(--sage-soft);
-  border:1px solid rgba(123,191,158,0.28);font-size:12.5px;color:#D6F6E4;
-  margin-bottom:20px;
+  border:1px solid rgba(123,191,158,0.28);font-size:12.5px;color:#D6F6E4;margin-bottom:18px;
 }
-
-.highlights-grid{display:grid;gap:12px;margin-bottom:22px}
+.highlights-grid{display:grid;gap:12px}
 @media(min-width:820px){.highlights-grid{grid-template-columns:repeat(3,1fr);gap:14px}}
-.hl-card{
-  background:rgba(255,238,220,0.04);border:1px solid var(--border);
-  border-radius:18px;padding:16px;
-}
+.hl-card{background:rgba(255,238,220,0.04);border:1px solid var(--border);border-radius:18px;padding:15px}
 .hl-card h4{margin:0 0 6px;font-family:var(--font-display);font-size:15.5px;color:var(--text)}
 .hl-card p{margin:0;font-size:13px;color:var(--text-2)}
 
-.pkg-grid{display:grid;gap:16px;margin-bottom:22px}
+.pkg-grid{display:grid;gap:16px;margin:16px 0 20px}
 @media(min-width:900px){.pkg-grid{grid-template-columns:repeat(3,1fr);gap:16px;align-items:stretch}}
 .pkg-card{
   background:var(--surface);border:1px solid var(--border);border-radius:24px;
-  padding:22px 20px;display:flex;flex-direction:column;justify-content:space-between;gap:16px;
+  padding:20px 18px;display:flex;flex-direction:column;justify-content:space-between;gap:15px;
 }
 .pkg-card.featured{
   background:linear-gradient(160deg,rgba(245,166,75,0.16),rgba(36,29,24,0.92) 60%);
-  border:1.5px solid rgba(245,166,75,0.55);
-  box-shadow:0 20px 50px rgba(245,166,75,0.12);
+  border:1.5px solid rgba(245,166,75,0.55);box-shadow:0 20px 50px rgba(245,166,75,0.12);
 }
-.pkg-badge{
-  display:inline-block;padding:4px 10px;border-radius:var(--radius-pill);
-  font-size:11px;font-weight:800;letter-spacing:0.04em;
-  background:rgba(255,237,218,0.09);color:var(--amber);margin-bottom:10px;
-}
-.pkg-card.featured .pkg-badge{background:var(--amber);color:#1A120B}
-.pkg-name{margin:0 0 10px;font-family:var(--font-display);font-size:17.5px;line-height:1.3}
-.pkg-price-box{
-  padding:12px 14px;border-radius:16px;background:rgba(15,12,10,0.56);
-  border:1px solid rgba(255,232,208,0.09);margin-bottom:14px;
-}
-.pkg-price-tw{
-  font-family:var(--font-display);font-size:21px;font-weight:800;color:var(--gold);
-  font-variant-numeric:tabular-nums;display:block;line-height:1.2;
-}
-.pkg-price-global{
-  font-size:13px;font-weight:700;color:var(--text-2);font-variant-numeric:tabular-nums;
-  display:block;margin-top:3px;
-}
-.pkg-list{margin:0;padding:0;list-style:none;display:grid;gap:9px;font-size:13px;color:var(--text-2)}
+.pkg-badge{display:inline-block;padding:4px 10px;border-radius:var(--radius-pill);font-size:11px;font-weight:800;letter-spacing:0.04em;background:rgba(255,237,218,0.09);color:var(--amber);margin-bottom:9px}
+.pkg-card.featured .pkg-badge,.select-card.active .pkg-badge{background:var(--amber);color:#1A120B}
+.pkg-name{margin:0 0 9px;font-family:var(--font-display);font-size:17px;line-height:1.3}
+.pkg-price-box{padding:11px 13px;border-radius:15px;background:rgba(15,12,10,0.56);border:1px solid rgba(255,232,208,0.09);margin-bottom:12px}
+.pkg-price-tw{font-family:var(--font-display);font-size:21px;font-weight:800;color:var(--gold);font-variant-numeric:tabular-nums;display:block;line-height:1.2}
+.pkg-price-global{font-size:12.5px;font-weight:700;color:var(--text-2);font-variant-numeric:tabular-nums;display:block;margin-top:3px}
+.pkg-list{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-size:12.8px;color:var(--text-2)}
 .pkg-list li{display:flex;align-items:flex-start;gap:8px;line-height:1.45}
 .pkg-check{color:var(--sage);font-weight:900;flex:0 0 auto;margin-top:1px}
 .pkg-actions{display:flex;flex-direction:column;gap:8px;padding-top:12px;border-top:1px solid rgba(255,232,208,0.08)}
 
 .inquiry-cta{
   background:linear-gradient(135deg,rgba(245,166,75,0.18),rgba(240,124,74,0.12),rgba(34,27,23,0.9));
-  border:1px solid rgba(245,166,75,0.4);border-radius:24px;
-  padding:24px 20px;text-align:center;
+  border:1px solid rgba(245,166,75,0.4);border-radius:24px;padding:24px 20px;text-align:center;
 }
 .inquiry-cta h3{margin:0 0 8px;font-family:var(--font-display);font-size:clamp(20px,3vw,26px)}
 .inquiry-cta p{margin:0 auto 16px;max-width:620px;font-size:14px;color:var(--text-2)}
 .cta-row{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
 
-/* Toast Notification */
 .toast{
   position:fixed;bottom:22px;left:50%;transform:translateX(-50%) translateY(20px);
   background:rgba(28,22,18,0.96);border:1px solid var(--border-strong);
   color:var(--text);padding:10px 18px;border-radius:var(--radius-pill);
   font-size:13px;font-weight:700;box-shadow:0 16px 40px rgba(0,0,0,0.55);
-  opacity:0;pointer-events:none;transition:all 0.22s ease;z-index:100;
+  opacity:0;pointer-events:none;transition:all 0.22s ease;z-index:100;max-width:92vw;text-align:center;
 }
 .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 
-/* Footer */
 .site-footer{
   margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,232,208,0.09);
   display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;
@@ -522,6 +500,14 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
       <button class="lang-btn" data-set-lang="zh" type="button">繁中</button>
     </div>
   </div>
+
+  <nav class="anchor-bar" aria-label="Quick Section Navigation">
+    <a class="anchor-pill active" href="#quiz" data-nav="quiz">🐾 <span class="t-en">Quiz</span><span class="bi-sep"> </span><span class="t-zh">測驗</span></a>
+    <a class="anchor-pill" href="#custom-pet" data-nav="custom-pet">✨ <span class="t-en">Custom Pet</span><span class="bi-sep"> </span><span class="t-zh">客製毛孩</span></a>
+    <a class="anchor-pill" href="#b2b-studio" data-nav="b2b-studio">🎬 <span class="t-en">B2B</span><span class="bi-sep"> </span><span class="t-zh">代操</span></a>
+    <a class="anchor-pill" href="#shop" data-nav="shop">🛍️ <span class="t-en">Shop</span><span class="bi-sep"> </span><span class="t-zh">選物</span></a>
+    <a class="anchor-pill" href="#mediakit" data-nav="mediakit">💼 <span class="t-en">Media Kit</span><span class="bi-sep"> </span><span class="t-zh">合作</span></a>
+  </nav>
 </header>
 
 <main class="shell">
@@ -532,26 +518,23 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
         <div class="live-pill">
           <span class="live-pulse" aria-hidden="true"></span>
           <span>
-            <span class="t-en">LIVE • 3,008+ IG Followers</span><span class="bi-sep">•</span><span class="t-zh">真實追蹤 3,008+ • 雙語日更</span>
+            <span class="t-en">LIVE • 3,595+ IG Followers · 38 Pieces</span><span class="bi-sep">•</span><span class="t-zh">真實追蹤 3,595+ · 38 篇作品</span>
           </span>
         </div>
         <h1>
-          PawSoul Theater <span aria-hidden="true" style="display:inline-flex;vertical-align:middle;margin-left:2px;color:var(--amber)"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><circle cx="7.5" cy="9.2" r="2.2"/><circle cx="12" cy="7.2" r="2.3"/><circle cx="16.5" cy="9.2" r="2.2"/><path d="M12 11.4c-3.1 0-5.4 2.2-5.4 4.7 0 1.6 1.2 2.7 2.8 2.7 1.1 0 1.8-.4 2.6-.4s1.5.4 2.6.4c1.6 0 2.8-1.1 2.8-2.7 0-2.5-2.3-4.7-5.4-4.7z"/></svg></span>
+          PawSoul Theater <span aria-hidden="true" style="display:inline-flex;vertical-align:middle;margin-left:2px;color:var(--amber)"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><circle cx="7.5" cy="9.2" r="2.2"/><circle cx="12" cy="7.2" r="2.3"/><circle cx="16.5" cy="9.2" r="2.2"/><path d="M12 11.4c-3.1 0-5.4 2.2-5.4 4.7 0 1.6 1.2 2.7 2.8 2.7 1.1 0 1.8-.4 2.6-.4s1.5.4 2.6.4c1.6 0 2.8-1.1 2.8-2.7 0-2.5-2.3-4.7-5.4-4.7z"/></svg></span>
           <span class="hero-sub-title">
             <span class="t-zh">毛孩爆笑劇場</span><span class="bi-sep">•</span><span class="t-en">Bilingual Pet Comedy</span>
           </span>
         </h1>
         <p class="hero-tone">
-          <span class="t-en">Humorous • Warm • Belly-Laugh — Daily shorts, cozy picks &amp; 15s Soul-Animal fun.</span>
-          <span class="t-sub-zh">幽默・溫暖・捧腹大笑 — 每日雙語毛孩短劇、療癒選物與 15 秒靈魂毛孩測驗。</span>
+          <span class="t-en">Humorous • Warm • Belly-Laugh — 15s Soul-Pet Quiz + free phone wallpapers, Custom Pet Stars &amp; B2B AI Pet Reels.</span>
+          <span class="t-sub-zh">幽默・溫暖・捧腹大笑 — 15 秒靈魂毛孩測驗＋免費手機桌布、客製專屬毛孩主角與 B2B AI 短影音代操。</span>
         </p>
         <div class="hero-actions">
-          <a class="btn-primary" href="https://www.instagram.com/jiucaimiao.tw/" target="_blank" rel="noopener noreferrer">
-            <span>Instagram @jiucaimiao.tw ↗</span>
-          </a>
-          <button class="btn-glass" type="button" data-jump-tab="mediakit">
-            <span><span class="t-en">Sponsor &amp; Media Kit</span><span class="bi-sep">/</span><span class="t-zh">品牌合作提案</span></span>
-          </button>
+          <a class="btn-primary" href="https://www.instagram.com/jiucaimiao.tw/" target="_blank" rel="noopener noreferrer">Instagram @jiucaimiao.tw ↗</a>
+          <a class="btn-glass" href="#custom-pet">✨ <span class="t-en">Custom Pet</span><span class="bi-sep">/</span><span class="t-zh">客製毛孩</span></a>
+          <a class="btn-glass" href="#b2b-studio">🎬 <span class="t-en">B2B 2-Week Pilot</span><span class="bi-sep">/</span><span class="t-zh">B2B 試跑代操</span></a>
         </div>
       </div>
 
@@ -559,54 +542,45 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
     </div>
   </section>
 
-  <!-- 3-Tab Navigation -->
-  <nav class="tabs-wrap" aria-label="Hub Sections">
-    <div class="tabs" role="tablist">
-      <button class="tab-btn active" role="tab" aria-selected="true" id="tabBtn-quiz" data-tab="quiz" type="button">
-        <span aria-hidden="true" style="color:var(--amber);display:inline-flex"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="7.5" cy="9.2" r="2.2"/><circle cx="12" cy="7.2" r="2.3"/><circle cx="16.5" cy="9.2" r="2.2"/><path d="M12 11.4c-3.1 0-5.4 2.2-5.4 4.7 0 1.6 1.2 2.7 2.8 2.7 1.1 0 1.8-.4 2.6-.4s1.5.4 2.6.4c1.6 0 2.8-1.1 2.8-2.7 0-2.5-2.3-4.7-5.4-4.7z"/></svg></span>
-        <span><span class="t-en">15s Quiz</span><span class="bi-sep">·</span><span class="t-zh">靈魂毛孩測驗</span></span>
-      </button>
-      <button class="tab-btn" role="tab" aria-selected="false" id="tabBtn-picks" data-tab="picks" type="button">
-        <span>🛍️</span>
-        <span><span class="t-en">Cozy Picks</span><span class="bi-sep">·</span><span class="t-zh">選物＆貼圖</span></span>
-      </button>
-      <button class="tab-btn" role="tab" aria-selected="false" id="tabBtn-mediakit" data-tab="mediakit" type="button">
-        <span>💼</span>
-        <span><span class="t-en">Media Kit</span><span class="bi-sep">·</span><span class="t-zh">合作＆代操</span></span>
-      </button>
-    </div>
-  </nav>
-
-  <!-- TAB 1: 15s SOUL-ANIMAL QUIZ -->
-  <section class="tab-panel active" id="panel-quiz" role="tabpanel" aria-labelledby="tabBtn-quiz">
+  <!-- SECTION 1: 15s QUIZ + WALLPAPER DOWNLOAD + VIP OPT-IN -->
+  <section class="hub-section" id="quiz" aria-label="15-Second Soul-Animal Quiz">
     <div class="card" id="quizContainer"></div>
   </section>
 
-  <!-- TAB 2: COZY PICKS & STICKERS -->
-  <section class="tab-panel" id="panel-picks" role="tabpanel" aria-labelledby="tabBtn-picks">
+  <!-- SECTION 2: CUSTOM PET PAWSOUL STAR -->
+  <section class="hub-section" id="custom-pet" aria-label="Custom Pet PawSoul Star">
+    <div class="card card-accent" id="customPetContainer"></div>
+  </section>
+
+  <!-- SECTION 3: B2B AI PET REELS STUDIO & SAVINGS CALCULATOR -->
+  <section class="hub-section" id="b2b-studio" aria-label="B2B AI Pet Reels Studio">
+    <div class="card" id="b2bStudioContainer"></div>
+  </section>
+
+  <!-- SECTION 4: SHOP & LINE STICKERS (with legacy #picks anchor) -->
+  <section class="hub-section" id="shop" aria-label="Cozy Picks and LINE Stickers">
+    <span id="picks" aria-hidden="true"></span>
     <div id="picksContainer"></div>
   </section>
 
-  <!-- TAB 3: SPONSOR & B2B MEDIA KIT -->
-  <section class="tab-panel" id="panel-mediakit" role="tabpanel" aria-labelledby="tabBtn-mediakit">
+  <!-- SECTION 5: SPONSOR & CREATOR MEDIA KIT -->
+  <section class="hub-section" id="mediakit" aria-label="Sponsor Media Kit">
     <div id="mediaKitContainer"></div>
   </section>
 
   <footer class="site-footer">
+    <div><strong>PawSoul Theater 🐾 毛孩爆笑劇場</strong> · @jiucaimiao.tw</div>
     <div>
-      <strong>PawSoul Theater 🐾 毛孩爆笑劇場</strong> · @jiucaimiao.tw
-    </div>
-    <div>
-      <span class="t-en">Verified Snapshot: 3,008+ followers · 33 live pieces · Synced 2026-12-09 UTC</span>
+      <span class="t-en">Verified Snapshot: 3,595+ followers · 38 live pieces · Synced 2026-12-15 UTC</span>
       <span class="bi-sep">|</span>
-      <span class="t-zh">即時同步數據：3,008+ 追蹤 · 33 篇作品 · 2026-12-09 UTC</span>
+      <span class="t-zh">即時同步數據：3,595+ 追蹤 · 38 篇作品 · 2026-12-15 UTC</span>
     </div>
   </footer>
 </main>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script id="hub-data" type="application/json">{"config":{"brand":{"nameEn":"PawSoul Theater","nameZh":"毛孩爆笑劇場","displayTitle":"PawSoul Theater 🐾 毛孩爆笑劇場","handle":"@jiucaimiao.tw","instagramUrl":"https://www.instagram.com/jiucaimiao.tw/","liveHubUrl":"https://qwwaawwqq.github.io/da2-media/pawsoul/","toneEn":"Humorous • Warm • Belly-Laugh","toneZh":"幽默・溫暖・捧腹大笑","toneBilingual":"Humorous • Warm • Belly-Laugh | 幽默・溫暖・捧腹大笑","taglineEn":"Bilingual pet comedy shorts, cozy daily picks & 15-second soul-animal fun.","taglineZh":"每日雙語毛孩爆笑短劇、療癒選物與 15 秒靈魂毛孩互動測驗。","contact":{"defaultChannel":"instagram_dm","instagramHandle":"@jiucaimiao.tw","instagramDmUrl":"https://www.instagram.com/jiucaimiao.tw/","contactEmail":""}},"lineStickerPack":{"id":"pawsoul_vol1","titleEn":"PawSoul Theater Vol.1 — 16 Stickers","titleZh":"毛孩爆笑劇場 Vol.1 — 16 張原創貼圖","status":"coming_soon","statusLabelEn":"Vol.1 Launch Drop • 16 Bilingual Stickers","statusLabelZh":"Vol.1 首發預告・16 張雙語爆笑貼圖","descriptionEn":"Everyday reactions starring Shiba, Ginger, Sunny & Zenbara — made for group chats, snack emergencies, and dramatic Mondays.","descriptionZh":"由阿柴、橘胖、旺財、佛豚領銜主演！專為群組吐槽、宵夜揪團與厭世星期一打造的 16 張萬用貼圖。","storeUrl":"https://www.instagram.com/jiucaimiao.tw/","ctaLabelEn":"Get Launch Alert via @jiucaimiao.tw","ctaLabelZh":"追蹤 @jiucaimiao.tw 領上架通知","previewStickers":[{"charId":"shiba","captionEn":"5 more mins...","captionZh":"再睡五分鐘..."},{"charId":"ginger","captionEn":"Snack radar ON!","captionZh":"罐罐雷達啟動！"},{"charId":"sunny","captionEn":"WALK TIME?!","captionZh":"要去散步了嗎！"},{"charId":"zenbara","captionEn":"Pure zen vibes","captionZh":"隨緣吧施主"}]},"affiliateShelf":{"disclosureEn":"Curated cozy picks we genuinely adore. Partner links may help cover extra treats for our cast at zero extra cost to you.","disclosureZh":"精選我們真心喜愛的療癒好物。透過合作連結選購完全不增加您的費用，還能幫毛孩劇團加菜小零食！","regions":{"tw":{"labelEn":"Taiwan Shopee Picks","labelZh":"🇹🇼 台灣蝦皮精選","storeNameEn":"Shopee Taiwan","storeNameZh":"蝦皮購物"},"global":{"labelEn":"Global Amazon Pet & Cozy Picks","labelZh":"🌍 Global Amazon 精選","storeNameEn":"Amazon","storeNameZh":"Amazon 全球購"}},"items":[{"id":"freeze_dried_treats","icon":"treats","badgeChar":"ginger","badgeEn":"Ginger Approved","badgeZh":"橘胖認證","titleEn":"Freeze-Dried Pet Treats","titleZh":"100% 原肉寵物凍乾零食","blurbEn":"Single-ingredient crunchy bites that turn dramatic side-eyes into instant best-behavior mode.","blurbZh":"純肉冷凍乾燥酥脆小塊，一秒收服挑嘴主子，連橘胖都瞬間坐好等開飯。","tw":{"priceRange":"NT$199–490","ctaLabelEn":"Browse on Shopee TW","ctaLabelZh":"前往台灣蝦皮逛逛","url":"https://shopee.tw/search?keyword=%E5%AF%B5%E7%89%A9%E5%87%8D%E4%B9%BE%E9%9B%B6%E9%A3%9F"},"global":{"priceRange":"US$12–26","ctaLabelEn":"Browse on Amazon","ctaLabelZh":"前往 Amazon 查看","url":"https://www.amazon.com/s?k=freeze+dried+cat+dog+treats"}},{"id":"automatic_pet_feeder","icon":"feeder","badgeChar":"shiba","badgeEn":"Shiba Lifesaver","badgeZh":"阿柴續命神器","titleEn":"Automatic Smart Pet Feeder","titleZh":"智能定時定量自動餵食器","blurbEn":"Protects your 6:00 AM sleep-in schedule while keeping meal times punctual to the second.","blurbZh":"終結清晨六點踩臉叫床！準時精準出糧，讓奴才週末也能安心賴床。","tw":{"priceRange":"NT$1,290–2,980","ctaLabelEn":"Browse on Shopee TW","ctaLabelZh":"前往台灣蝦皮逛逛","url":"https://shopee.tw/search?keyword=%E5%AF%B5%E7%89%A9%E8%87%AA%E5%8B%95%E9%A4%B5%E9%A3%9F%E5%99%A8"},"global":{"priceRange":"US$45–89","ctaLabelEn":"Browse on Amazon","ctaLabelZh":"前往 Amazon 查看","url":"https://www.amazon.com/s?k=automatic+pet+feeder+timer"}},{"id":"self_warming_bed","icon":"bed","badgeChar":"zenbara","badgeEn":"Zenbara Cloud","badgeZh":"佛豚雲朵窩","titleEn":"Self-Warming Cozy Pet Bed","titleZh":"雲朵自發熱療癒毛孩窩","blurbEn":"Plush donut cushioning that radiates gentle warmth for peak afternoon nap enlightenment.","blurbZh":"蓬鬆甜甜圈包覆感加上蓄熱內層，一躺上去立刻進入佛系深層午睡模式。","tw":{"priceRange":"NT$450–1,190","ctaLabelEn":"Browse on Shopee TW","ctaLabelZh":"前往台灣蝦皮逛逛","url":"https://shopee.tw/search?keyword=%E5%AF%B5%E7%89%A9%E4%BF%9D%E6%9A%96%E7%AA%A9"},"global":{"priceRange":"US$24–48","ctaLabelEn":"Browse on Amazon","ctaLabelZh":"前往 Amazon 查看","url":"https://www.amazon.com/s?k=self+warming+cozy+pet+bed"}},{"id":"interactive_cat_toy","icon":"toy","badgeChar":"sunny","badgeEn":"Zoomie Burner","badgeZh":"放電救星","titleEn":"Interactive Cat Laser & Feather Toy","titleZh":"自動逗貓雷射羽毛放電玩具","blurbEn":"Turns 3:00 AM hallway parkour into joyful daytime cardio so everyone sleeps peacefully.","blurbZh":"把凌晨三點客廳酷跑提前變身白天快樂放電，毛孩玩瘋、人類好眠。","tw":{"priceRange":"NT$249–690","ctaLabelEn":"Browse on Shopee TW","ctaLabelZh":"前往台灣蝦皮逛逛","url":"https://shopee.tw/search?keyword=%E8%87%AA%E5%8B%95%E9%80%97%E8%B2%93%E7%8E%A9%E5%85%B7+%E7%BE%BD%E6%AF%9B"},"global":{"priceRange":"US$15–32","ctaLabelEn":"Browse on Amazon","ctaLabelZh":"前往 Amazon 查看","url":"https://www.amazon.com/s?k=interactive+cat+laser+feather+toy"}},{"id":"capybara_desk_plush","icon":"plush","badgeChar":"zenbara","badgeEn":"Desk Zen Buddy","badgeZh":"鎮桌小水豚","titleEn":"Cute Capybara Desk Plush","titleZh":"頭頂橘子療癒水豚君玩偶","blurbEn":"Soft squishy desk companion reminding you to breathe through wild Monday meetings.","blurbZh":"超軟 Q 辦公桌鎮桌神器，每逢崩潰星期一摸兩下立刻回血 100%。","tw":{"priceRange":"NT$180–450","ctaLabelEn":"Browse on Shopee TW","ctaLabelZh":"前往台灣蝦皮逛逛","url":"https://shopee.tw/search?keyword=%E6%B0%B4%E8%B1%9A+%E7%8E%A9%E5%81%B6+%E6%A9%98%E5%AD%90"},"global":{"priceRange":"US$14–25","ctaLabelEn":"Browse on Amazon","ctaLabelZh":"前往 Amazon 查看","url":"https://www.amazon.com/s?k=cute+capybara+plush+desk"}},{"id":"pet_hair_lint_roller","icon":"roller","badgeChar":"sunny","badgeEn":"Wardrobe Hero","badgeZh":"黑衣救星","titleEn":"Reusable Pet Hair Lint Roller","titleZh":"免耗材寵物黏毛除毛滾輪","blurbEn":"Lifts fur off couches and dark sweaters in seconds — zero sticky-tape waste.","blurbZh":"沙發、黑外套來回刷兩下毛髮秒乾淨，免撕黏紙環保又省心。","tw":{"priceRange":"NT$169–399","ctaLabelEn":"Browse on Shopee TW","ctaLabelZh":"前往台灣蝦皮逛逛","url":"https://shopee.tw/search?keyword=%E5%AF%B5%E7%89%A9%E9%99%A4%E6%AF%9B%E6%BB%BE%E8%BC%AA"},"global":{"priceRange":"US$16–28","ctaLabelEn":"Browse on Amazon","ctaLabelZh":"前往 Amazon 查看","url":"https://www.amazon.com/s?k=reusable+pet+hair+remover+roller"}}]},"mediaKit":{"headlineEn":"Partner with PawSoul Theater","headlineZh":"與毛孩爆笑劇場攜手合作","subheadlineEn":"Bilingual vertical pet comedy built for high saves, warm laughs, and natural product storytelling across Taiwan & global audiences.","subheadlineZh":"結合幽默與溫度的雙語毛孩短影音舞台，自然融入品牌亮點，同步觸及台灣與海外愛寵族群。","cadenceSummaryEn":"7×/week Dynamic Cinema Reels + 2×/week Saveable Guides + Daily Auto-Stories","cadenceSummaryZh":"每週 7 支動態短劇 Reels＋2 篇高收藏圖文指南＋每日限時動態","audienceHighlights":[{"titleEn":"Bilingual Dual-Region Reach","titleZh":"中英雙語跨區觸及","descEn":"Every Reel and guide ships with crisp English + Traditional Chinese captions for Taiwan & international pet lovers.","descZh":"每支短劇與指南皆配置高可讀性中英雙語字幕，一次連結台灣與國際愛寵受眾。"},{"titleEn":"4 Memorable Original IP Characters","titleZh":"4 位鮮明原創毛孩主角","descEn":"Shiba, Ginger, Sunny & Zenbara create instant visual recall and playful product integrations viewers actually finish watching.","descZh":"阿柴、橘胖、旺財、佛豚各自擁有鮮明性格，讓產品置入自然爆笑、完播率更高。"},{"titleEn":"Consistent Studio-Cadence Engine","titleZh":"穩定高頻日更製作力","descEn":"7×/week Dynamic Cinema Reels, 2×/week Saveable Guides & Daily Auto-Stories keep momentum active all month.","descZh":"每週 7 支動態短劇、2 篇可收藏攻略與每日限動，維持穩定曝光與互動熱度。"}],"packages":[{"id":"native_reel","featured":false,"badgeEn":"Fastest Spotlight","badgeZh":"單支爆款首選","nameEn":"Native 10s Bilingual Pet Comedy Reel","nameZh":"原生 10 秒雙語毛孩爆笑短劇 Reel","priceTw":"NT$8,000–25,000","priceGlobal":"US$300–1,200","deliverablesEn":["1 custom 10s vertical comedy Reel integrating your product organically","Bilingual EN + Traditional Chinese subtitles & warm sound design","24h IG Story link-sticker boost + 7-day Bio Hub spotlight","Brand-safe QA review prior to publishing"],"deliverablesZh":["1 支客製 10 秒直式毛孩爆笑短劇，自然融入品牌產品","中英雙語高質感字幕＋幽默節奏音效設計","24 小時 IG 限動導流貼紙＋Bio 選物頁 7 日曝光位","上線前完整品牌安全審核確認"]},{"id":"full_launch_bundle","featured":true,"badgeEn":"Most Popular Bundle","badgeZh":"熱門完整套組","nameEn":"Full Launch Bundle (2 Reels + 4-Slide Saveable Guide + Stories + Bio Link)","nameZh":"完整新品啟動包（2 支 Reels＋4 頁收藏指南＋限動＋Bio 導流）","priceTw":"NT$22,000–45,000","priceGlobal":"US$800–1,800","deliverablesEn":["2 bilingual pet-comedy Reels covering hero hook + everyday use case","1 saveable 4-slide bilingual visual carousel guide","Coordinated multi-day IG Stories with direct click-through stickers","30-day featured card placement inside PawSoul Hub Cozy Picks"],"deliverablesZh":["2 支雙語毛孩爆笑 Reels（主打亮點篇＋日常情境篇）","1 篇 4 頁雙語高收藏圖文懶人包指南","多日聯動 IG 限時動態＋直達導購貼紙","PawSoul Hub 療癒選物專區 30 日精選置頂導流"]},{"id":"b2b_retainer","featured":false,"badgeEn":"Turnkey B2B Engine","badgeZh":"品牌月配代操引擎","nameEn":"B2B Automated AI Pet Short-Video Engine Retainer (Monthly)","nameZh":"B2B 自動化 AI 毛孩短影音引擎月費代操","priceTw":"NT$30,000–60,000/mo","priceGlobal":"US$1,500–3,000/mo","deliverablesEn":["Custom brand pet mascot bible & recurring bilingual comedy formats","Automated monthly batch of cinema-grade vertical Reels + saveable carousels","Daily Story-ready vertical assets formatted for IG, TikTok & Shorts","Dedicated creative direction & monthly iteration cadence"],"deliverablesZh":["專屬品牌毛孩吉祥物設定集與系列雙語喜劇腳本模板","每月自動化批次產出電影感直式短劇 Reels＋收藏圖文","可直接發布至 IG / TikTok / Shorts 的每日限動素材包","專屬創意統籌與每月數據回饋優化節奏"]}],"inquiryTemplateEn":"Hi PawSoul Theater (@jiucaimiao.tw)! We'd love to explore a collaboration for [Brand/Product] — interested in: [Package Name]. Target launch window: [Month].","inquiryTemplateZh":"哈囉毛孩爆笑劇場 (@jiucaimiao.tw)！我們是 [品牌名稱]，想洽談 [產品] 的合作，對 [合作方案] 很有興趣，預計上線時間為 [月份]！"}},"live":{"followersCount":3008,"followersFormatted":"3,008+","mediaCount":33,"syncedDateUtc":"2026-12-09 UTC","syncedRaw":"2026-12-09T21:07:01.322795+00:00","username":"jiucaimiao.tw","sourceVerified":true}}</script>
+<script id="hub-data" type="application/json">{"config":{"schemaVersion":"2.0.0","brand":{"nameEn":"PawSoul Theater","nameZh":"毛孩爆笑劇場","displayTitle":"PawSoul Theater 🐾 毛孩爆笑劇場","handle":"@jiucaimiao.tw","instagramUrl":"https://www.instagram.com/jiucaimiao.tw/","liveHubUrl":"https://qwwaawwqq.github.io/da2-media/pawsoul/","toneEn":"Humorous • Warm • Belly-Laugh","toneZh":"幽默・溫暖・捧腹大笑","toneBilingual":"Humorous • Warm • Belly-Laugh | 幽默・溫暖・捧腹大笑","taglineEn":"Bilingual pet comedy shorts, 15s Soul-Animal quiz + free wallpapers, custom pet stars & B2B AI Pet Reels studio.","taglineZh":"每日雙語毛孩爆笑短劇、15 秒靈魂毛孩測驗＋免費手機桌布、客製毛孩主角變身與 B2B AI 短影音代操。","contact":{"defaultChannel":"instagram_dm","instagramHandle":"@jiucaimiao.tw","instagramDmUrl":"https://www.instagram.com/jiucaimiao.tw/","contactEmail":""}},"vipWallpaperDrop":{"code":"PAWSOULVIP","titleEn":"Free 1080×1920 Phone Wallpaper & VIP Drop","titleZh":"免費領 1080×1920 專屬桌布＋VIP 貼圖首發通知","subtitleEn":"Download your crisp lock-screen wallpaper instantly, then save your optional IG handle or email for Vol.1 LINE Sticker alerts & future freebie drops.","subtitleZh":"免登入即可下載高解析鎖屏手機桌布！留下選填 IG 帳號或 Email 解鎖 VIP 暗號，搶先獲得 Vol.1 LINE 貼圖上架與限定免費桌布通知。","wallpaperBtnEn":"Download Free Phone Wallpaper (1080×1920)","wallpaperBtnZh":"免費下載專屬手機桌布","unlockBtnEn":"Unlock VIP Code PAWSOULVIP & Copy DM/Notify Message","unlockBtnZh":"解鎖 VIP 暗號 PAWSOULVIP 並複製通知訊息","dmTemplateEn":"Hi @jiucaimiao.tw! VIP Code: PAWSOULVIP — My PawSoul Quiz result is [Soul Animal]. Please add [Contact] to the Vol.1 LINE Sticker & future freebie drop alert list!","dmTemplateZh":"哈囉 @jiucaimiao.tw！VIP 暗號：PAWSOULVIP — 我的靈魂毛孩測驗結果是 [Soul Animal]，請把 [Contact] 加入 Vol.1 LINE 貼圖上架與免費桌布通知名單！"},"customPetPack":{"headlineEn":"Turn Your Pet into a PawSoul Star!","headlineZh":"把你的毛孩變成 PawSoul 主角！","subheadlineEn":"Send 2–3 clear photos via IG DM — we craft a cinema-grade 3D PawSoul digital makeover delivered in 48h with zero shipping wait.","subheadlineZh":"私訊傳 2–3 張毛孩清楚照片，48 小時內打造專屬 3D 電影感 PawSoul 主角變身包，純數位高清交付、零運費！","badgeEn":"48H DIGITAL DELIVERY • 0 SHIPPING","badgeZh":"48 小時數位交付・零運費","packages":[{"id":"portrait_pack","featured":false,"badgeEn":"Cozy Essential","badgeZh":"高人氣入門款","nameEn":"3D Cinema PawSoul Portrait + 4K Wallpapers","nameZh":"3D 電影級主角肖像＋4 張 4K 手機桌布包","priceTw":"NT$299","priceGlobal":"US$9.99","turnaroundEn":"48h delivery · 0 shipping","turnaroundZh":"48 小時交付・免運費","deliverablesEn":["1 bespoke 3D Cinema PawSoul Portrait starring your fur-baby","4 matching 4K phone wallpapers (lock-screen & home-screen framed)","48h digital cloud delivery — zero shipping wait worldwide"],"deliverablesZh":["1 張高解析 3D 電影級 PawSoul 專屬毛孩主角肖像","4 張同系列 4K 手機桌布（完美避開鎖屏時鐘構圖）","48 小時數位高清交付，零運費、台灣與海外皆可訂製"]},{"id":"mini_reel_pack","featured":true,"badgeEn":"Birthday & Story Hit","badgeZh":"生日炫娃最熱銷","nameEn":"Custom 7s Bilingual Pet Mini-Reel Pack","nameZh":"專屬 7 秒雙語毛孩小短片＋全套肖像桌布","priceTw":"NT$599","priceGlobal":"US$19.99","turnaroundEn":"48h delivery · Story & Reel ready","turnaroundZh":"48 小時交付・限動／Reels 直發","deliverablesEn":["Custom 7-second bilingual vertical Pet Mini-Reel (1080×1920)","Includes 3D Cinema Portrait + all 4 matching 4K phone wallpapers","Ideal for pet birthdays, friend gifts & instant IG Story shares"],"deliverablesZh":["1 支客製 7 秒中英雙語直式毛孩專屬小短片（1080×1920）","完整包含 3D 電影級主角肖像＋4 張 4K 專屬手機桌布","超適合毛孩生日慶生、送閨蜜驚喜與 IG 限動炫娃分享"]}],"options":{"species":[{"id":"dog","emoji":"🐶","labelEn":"Dog","labelZh":"狗"},{"id":"cat","emoji":"🐱","labelEn":"Cat","labelZh":"貓"},{"id":"other","emoji":"🐾","labelEn":"Other Pet","labelZh":"萌寵"}],"vibes":[{"id":"shiba","emoji":"🐶","labelEn":"Shiba Drama Critic","labelZh":"Shiba 戲精吐槽"},{"id":"ginger","emoji":"🐱","labelEn":"Ginger Cozy Foodie","labelZh":"Ginger 吃貨暖萌"},{"id":"sunny","emoji":"🐶","labelEn":"Sunny Happy Sunshine","labelZh":"Sunny 快樂小太陽"},{"id":"zenbara","emoji":"🦫","labelEn":"Zenbara Calm Healer","labelZh":"Zenbara 佛系療癒"}],"occasions":[{"id":"daily","emoji":"✨","labelEn":"Daily Cute","labelZh":"日常炫娃"},{"id":"birthday","emoji":"🎂","labelEn":"Birthday","labelZh":"生日祝福"},{"id":"gift","emoji":"🎁","labelEn":"Gift","labelZh":"送朋友驚喜"}]},"orderTemplateEn":"Hi @jiucaimiao.tw! I'd like to book a Custom PawSoul Star Pack:\n• Pack: [PackName] ([Price])\n• Pet: [Species][PetName]\n• PawSoul Vibe: [Vibe]\n• Occasion: [Occasion]\nI'm ready to send 2–3 clear photos of my fur-baby!","orderTemplateZh":"哈囉 @jiucaimiao.tw！我想預約【把毛孩變成 PawSoul 主角】客製方案：\n• 方案：[PackName]（[Price]）\n• 毛孩：[Species][PetName]\n• 風格：[Vibe]\n• 主題：[Occasion]\n我準備好傳 2–3 張毛孩清楚照片囉！"},"b2bStudio":{"headlineEn":"B2B AI Pet Reels Automation Studio","headlineZh":"B2B AI 萌寵短影音自動化代操","subheadlineEn":"Studio-grade vertical pet Reels for pet shops, vet clinics, pet hotels & treat brands — predictable delivery without live filming stress.","subheadlineZh":"專為寵物店、動物醫院、寵物旅館與零食品牌打造的 AI 萌寵短影音代操引擎——免租棚、免等毛孩配合，穩定高頻曝光！","traditionalAgencyBenchmark":{"labelEn":"Traditional Agency Benchmark","labelZh":"傳統攝影棚＋社群代操行情","twMonthly":60000,"globalMonthly":2500,"twDisplay":"NT$60,000/mo","globalDisplay":"US$2,500/mo","typicalReelsPerMonth":8},"plans":[{"id":"pilot_2wk","featured":true,"badgeEn":"Best First Trial","badgeZh":"低門檻 2 週試跑","nameEn":"2-Week Pilot","nameZh":"2 週快速試跑包","periodLabelEn":"14-day sprint","periodLabelZh":"14 天完整交付","periodMonths":0.5,"priceTw":9900,"priceTwDisplay":"NT$9,900","priceGlobal":299,"priceGlobalDisplay":"US$299","reelsCount":6,"storiesCount":6,"bestForEn":"Pet shops, vet clinics, pet hotels & treat brands","bestForZh":"寵物店、動物醫院、寵物旅館與零食品牌首試","deliverablesEn":["6 custom bilingual pet Reels formatted for IG, TikTok & Shorts","6 matching vertical Stories with crisp callout cards","Brand-safe QA review & full asset delivery within 14 days","Ideal low-risk pilot for pet shops, vet clinics, pet hotels & treat brands"],"deliverablesZh":["6 支客製中英雙語萌寵短劇 Reels（IG / TikTok / Shorts 通用）","6 組配套直式限時動態視覺與重點字卡","全片品牌安全品管 QA，14 天內完整打包交付","寵物店、動物醫院、寵物旅館、零食品牌零壓力快速試水溫首選"]},{"id":"monthly_starter","featured":false,"badgeEn":"Steady Monthly","badgeZh":"穩定月配熱銷","nameEn":"Monthly Starter","nameZh":"月費入門代操","periodLabelEn":"monthly cadence","periodLabelZh":"每月穩定交付","periodMonths":1,"priceTw":25000,"priceTwDisplay":"NT$25,000/mo","priceGlobal":799,"priceGlobalDisplay":"US$799/mo","reelsCount":15,"storiesCount":15,"bestForEn":"Growing pet brands, salons & clinics","bestForZh":"成長期寵物品牌、美容館與動物醫院","deliverablesEn":["15 custom bilingual pet Reels / month (every-other-day cadence)","15 coordinated vertical Stories ready to post","Monthly analytics report & next-month hook optimization","Consistent brand tone & natural product spotlight integration"],"deliverablesZh":["每月 15 支客製雙語萌寵 Reels（穩定隔日更新節奏）","每月 15 組配套直式限時動態即發素材","月度成效數據分析報表＋下月開頭腳本優化建議","品牌口吻一致化＋主打產品與服務亮點自然置入"]},{"id":"monthly_growth","featured":false,"badgeEn":"Daily Flagship","badgeZh":"旗艦日更引擎","nameEn":"Growth Pro","nameZh":"成長旗艦日更","periodLabelEn":"daily publishing engine","periodLabelZh":"每日不斷更引擎","periodMonths":1,"priceTw":45000,"priceTwDisplay":"NT$45,000/mo","priceGlobal":1499,"priceGlobalDisplay":"US$1,499/mo","reelsCount":30,"storiesCount":30,"bestForEn":"Pet DTC brands & multi-branch vet/hotel groups","bestForZh":"寵物電商 DTC 品牌與多館連鎖品牌","deliverablesEn":["30 daily bilingual pet Reels / month across IG, TikTok & Shorts","30 daily Stories keeping brand recall active every single day","Custom brand character IP & recurring mascot bible","Live performance dashboard & priority creative iteration"],"deliverablesZh":["每月 30 支日更雙語萌寵 Reels（IG / TikTok / Shorts 三平台）","每月 30 組每日限時動態，天天維持品牌記憶點","量身打造專屬品牌毛孩 IP 角色與固定設定集","即時成效追蹤看板＋優先創意腳本排程對齊"]}],"briefTemplateEn":"Hi PawSoul Theater (@jiucaimiao.tw)! We'd like a 48h custom brand sample brief for [BrandName].\n• Plan: [PlanName] ([Price])\n• Scope: [Reels] Reels + [Stories] Stories\n• Est. Savings vs Traditional Agency: [Savings]\n• Hero product/service: [Describe in 1 line]","briefTemplateZh":"哈囉毛孩爆笑劇場 (@jiucaimiao.tw)！我們是 [BrandName]，想預約【48 小時品牌試做需求】！\n• 感興趣方案：[PlanName]（[Price]）\n• 交付內容：[Reels] 支 Reels＋[Stories] 組限動\n• 相較傳統代操預估省下：[Savings]\n• 主打商品／服務：[1 句話簡介]"},"lineStickerPack":{"id":"pawsoul_vol1","titleEn":"PawSoul Theater Vol.1 — 16 Stickers","titleZh":"毛孩爆笑劇場 Vol.1 — 16 張原創貼圖","status":"coming_soon","statusLabelEn":"Vol.1 Launch Drop • 16 Bilingual Stickers","statusLabelZh":"Vol.1 首發預告・16 張雙語爆笑貼圖","descriptionEn":"Everyday reactions starring Shiba, Ginger, Sunny & Zenbara — made for group chats, snack emergencies, and dramatic Mondays.","descriptionZh":"由阿柴、橘胖、旺財、佛豚領銜主演！專為群組吐槽、宵夜揪團與厭世星期一打造的 16 張萬用貼圖。","storeUrl":"https://www.instagram.com/jiucaimiao.tw/","ctaLabelEn":"Get Launch Alert via @jiucaimiao.tw","ctaLabelZh":"追蹤 @jiucaimiao.tw 領上架通知","previewStickers":[{"charId":"shiba","captionEn":"5 more mins...","captionZh":"再睡五分鐘..."},{"charId":"ginger","captionEn":"Snack radar ON!","captionZh":"罐罐雷達啟動！"},{"charId":"sunny","captionEn":"WALK TIME?!","captionZh":"要去散步了嗎！"},{"charId":"zenbara","captionEn":"Pure zen vibes","captionZh":"隨緣吧施主"}]},"affiliateShelf":{"disclosureEn":"Curated cozy picks we genuinely adore. Partner links may help cover extra treats for our cast at zero extra cost to you.","disclosureZh":"精選我們真心喜愛的療癒好物。透過合作連結選購完全不增加您的費用，還能幫毛孩劇團加菜小零食！","regions":{"tw":{"labelEn":"Taiwan Shopee Picks","labelZh":"🇹🇼 台灣蝦皮精選","storeNameEn":"Shopee Taiwan","storeNameZh":"蝦皮購物"},"global":{"labelEn":"Global Amazon Pet & Cozy Picks","labelZh":"🌍 Global Amazon 精選","storeNameEn":"Amazon","storeNameZh":"Amazon 全球購"}},"items":[{"id":"freeze_dried_treats","icon":"treats","badgeChar":"ginger","badgeEn":"Ginger Approved","badgeZh":"橘胖認證","titleEn":"Freeze-Dried Pet Treats","titleZh":"100% 原肉寵物凍乾零食","blurbEn":"Single-ingredient crunchy bites that turn dramatic side-eyes into instant best-behavior mode.","blurbZh":"純肉冷凍乾燥酥脆小塊，一秒收服挑嘴主子，連橘胖都瞬間坐好等開飯。","tw":{"priceRange":"NT$199–490","ctaLabelEn":"Browse on Shopee TW","ctaLabelZh":"前往台灣蝦皮逛逛","url":"https://shopee.tw/search?keyword=%E5%AF%B5%E7%89%A9%E5%87%8D%E4%B9%BE%E9%9B%B6%E9%A3%9F"},"global":{"priceRange":"US$12–26","ctaLabelEn":"Browse on Amazon","ctaLabelZh":"前往 Amazon 查看","url":"https://www.amazon.com/s?k=freeze+dried+cat+dog+treats"}},{"id":"automatic_pet_feeder","icon":"feeder","badgeChar":"shiba","badgeEn":"Shiba Lifesaver","badgeZh":"阿柴續命神器","titleEn":"Automatic Smart Pet Feeder","titleZh":"智能定時定量自動餵食器","blurbEn":"Protects your 6:00 AM sleep-in schedule while keeping meal times punctual to the second.","blurbZh":"終結清晨六點踩臉叫床！準時精準出糧，讓奴才週末也能安心賴床。","tw":{"priceRange":"NT$1,290–2,980","ctaLabelEn":"Browse on Shopee TW","ctaLabelZh":"前往台灣蝦皮逛逛","url":"https://shopee.tw/search?keyword=%E5%AF%B5%E7%89%A9%E8%87%AA%E5%8B%95%E9%A4%B5%E9%A3%9F%E5%99%A8"},"global":{"priceRange":"US$45–89","ctaLabelEn":"Browse on Amazon","ctaLabelZh":"前往 Amazon 查看","url":"https://www.amazon.com/s?k=automatic+pet+feeder+timer"}},{"id":"self_warming_bed","icon":"bed","badgeChar":"zenbara","badgeEn":"Zenbara Cloud","badgeZh":"佛豚雲朵窩","titleEn":"Self-Warming Cozy Pet Bed","titleZh":"雲朵自發熱療癒毛孩窩","blurbEn":"Plush donut cushioning that radiates gentle warmth for peak afternoon nap enlightenment.","blurbZh":"蓬鬆甜甜圈包覆感加上蓄熱內層，一躺上去立刻進入佛系深層午睡模式。","tw":{"priceRange":"NT$450–1,190","ctaLabelEn":"Browse on Shopee TW","ctaLabelZh":"前往台灣蝦皮逛逛","url":"https://shopee.tw/search?keyword=%E5%AF%B5%E7%89%A9%E4%BF%9D%E6%9A%96%E7%AA%A9"},"global":{"priceRange":"US$24–48","ctaLabelEn":"Browse on Amazon","ctaLabelZh":"前往 Amazon 查看","url":"https://www.amazon.com/s?k=self+warming+cozy+pet+bed"}},{"id":"interactive_cat_toy","icon":"toy","badgeChar":"sunny","badgeEn":"Zoomie Burner","badgeZh":"放電救星","titleEn":"Interactive Cat Laser & Feather Toy","titleZh":"自動逗貓雷射羽毛放電玩具","blurbEn":"Turns 3:00 AM hallway parkour into joyful daytime cardio so everyone sleeps peacefully.","blurbZh":"把凌晨三點客廳酷跑提前變身白天快樂放電，毛孩玩瘋、人類好眠。","tw":{"priceRange":"NT$249–690","ctaLabelEn":"Browse on Shopee TW","ctaLabelZh":"前往台灣蝦皮逛逛","url":"https://shopee.tw/search?keyword=%E8%87%AA%E5%8B%95%E9%80%97%E8%B2%93%E7%8E%A9%E5%85%B7+%E7%BE%BD%E6%AF%9B"},"global":{"priceRange":"US$15–32","ctaLabelEn":"Browse on Amazon","ctaLabelZh":"前往 Amazon 查看","url":"https://www.amazon.com/s?k=interactive+cat+laser+feather+toy"}},{"id":"capybara_desk_plush","icon":"plush","badgeChar":"zenbara","badgeEn":"Desk Zen Buddy","badgeZh":"鎮桌小水豚","titleEn":"Cute Capybara Desk Plush","titleZh":"頭頂橘子療癒水豚君玩偶","blurbEn":"Soft squishy desk companion reminding you to breathe through wild Monday meetings.","blurbZh":"超軟 Q 辦公桌鎮桌神器，每逢崩潰星期一摸兩下立刻回血 100%。","tw":{"priceRange":"NT$180–450","ctaLabelEn":"Browse on Shopee TW","ctaLabelZh":"前往台灣蝦皮逛逛","url":"https://shopee.tw/search?keyword=%E6%B0%B4%E8%B1%9A+%E7%8E%A9%E5%81%B6+%E6%A9%98%E5%AD%90"},"global":{"priceRange":"US$14–25","ctaLabelEn":"Browse on Amazon","ctaLabelZh":"前往 Amazon 查看","url":"https://www.amazon.com/s?k=cute+capybara+plush+desk"}},{"id":"pet_hair_lint_roller","icon":"roller","badgeChar":"sunny","badgeEn":"Wardrobe Hero","badgeZh":"黑衣救星","titleEn":"Reusable Pet Hair Lint Roller","titleZh":"免耗材寵物黏毛除毛滾輪","blurbEn":"Lifts fur off couches and dark sweaters in seconds — zero sticky-tape waste.","blurbZh":"沙發、黑外套來回刷兩下毛髮秒乾淨，免撕黏紙環保又省心。","tw":{"priceRange":"NT$169–399","ctaLabelEn":"Browse on Shopee TW","ctaLabelZh":"前往台灣蝦皮逛逛","url":"https://shopee.tw/search?keyword=%E5%AF%B5%E7%89%A9%E9%99%A4%E6%AF%9B%E6%BB%BE%E8%BC%AA"},"global":{"priceRange":"US$16–28","ctaLabelEn":"Browse on Amazon","ctaLabelZh":"前往 Amazon 查看","url":"https://www.amazon.com/s?k=reusable+pet+hair+remover+roller"}}]},"mediaKit":{"headlineEn":"Partner with PawSoul Theater","headlineZh":"與毛孩爆笑劇場攜手合作","subheadlineEn":"Bilingual vertical pet comedy built for high saves, warm laughs, and natural product storytelling across Taiwan & global audiences.","subheadlineZh":"結合幽默與溫度的雙語毛孩短影音舞台，自然融入品牌亮點，同步觸及台灣與海外愛寵族群。","cadenceSummaryEn":"7×/week Dynamic Cinema Reels + 2×/week Saveable Guides + Daily Auto-Stories","cadenceSummaryZh":"每週 7 支動態短劇 Reels＋2 篇高收藏圖文指南＋每日限時動態","audienceHighlights":[{"titleEn":"Bilingual Dual-Region Reach","titleZh":"中英雙語跨區觸及","descEn":"Every Reel and guide ships with crisp English + Traditional Chinese captions for Taiwan & international pet lovers.","descZh":"每支短劇與指南皆配置高可讀性中英雙語字幕，一次連結台灣與國際愛寵受眾。"},{"titleEn":"4 Memorable Original IP Characters","titleZh":"4 位鮮明原創毛孩主角","descEn":"Shiba, Ginger, Sunny & Zenbara create instant visual recall and playful product integrations viewers actually finish watching.","descZh":"阿柴、橘胖、旺財、佛豚各自擁有鮮明性格，讓產品置入自然爆笑、完播率更高。"},{"titleEn":"Consistent Studio-Cadence Engine","titleZh":"穩定高頻日更製作力","descEn":"7×/week Dynamic Cinema Reels, 2×/week Saveable Guides & Daily Auto-Stories keep momentum active all month.","descZh":"每週 7 支動態短劇、2 篇可收藏攻略與每日限動，維持穩定曝光與互動熱度。"}],"packages":[{"id":"native_reel","featured":false,"badgeEn":"Fastest Spotlight","badgeZh":"單支爆款首選","nameEn":"Native 10s Bilingual Pet Comedy Reel","nameZh":"原生 10 秒雙語毛孩爆笑短劇 Reel","priceTw":"NT$8,000–25,000","priceGlobal":"US$300–1,200","deliverablesEn":["1 custom 10s vertical comedy Reel integrating your product organically","Bilingual EN + Traditional Chinese subtitles & warm sound design","24h IG Story link-sticker boost + 7-day Bio Hub spotlight","Brand-safe QA review prior to publishing"],"deliverablesZh":["1 支客製 10 秒直式毛孩爆笑短劇，自然融入品牌產品","中英雙語高質感字幕＋幽默節奏音效設計","24 小時 IG 限動導流貼紙＋Bio 選物頁 7 日曝光位","上線前完整品牌安全審核確認"]},{"id":"full_launch_bundle","featured":true,"badgeEn":"Most Popular Bundle","badgeZh":"熱門完整套組","nameEn":"Full Launch Bundle (2 Reels + 4-Slide Saveable Guide + Stories + Bio Link)","nameZh":"完整新品啟動包（2 支 Reels＋4 頁收藏指南＋限動＋Bio 導流）","priceTw":"NT$22,000–45,000","priceGlobal":"US$800–1,800","deliverablesEn":["2 bilingual pet-comedy Reels covering hero hook + everyday use case","1 saveable 4-slide bilingual visual carousel guide","Coordinated multi-day IG Stories with direct click-through stickers","30-day featured card placement inside PawSoul Hub Cozy Picks"],"deliverablesZh":["2 支雙語毛孩爆笑 Reels（主打亮點篇＋日常情境篇）","1 篇 4 頁雙語高收藏圖文懶人包指南","多日聯動 IG 限時動態＋直達導購貼紙","PawSoul Hub 療癒選物專區 30 日精選置頂導流"]},{"id":"b2b_retainer","featured":false,"badgeEn":"Turnkey B2B Engine","badgeZh":"品牌月配代操引擎","nameEn":"B2B Automated AI Pet Short-Video Engine Retainer (Monthly)","nameZh":"B2B 自動化 AI 毛孩短影音引擎月費代操","priceTw":"NT$30,000–60,000/mo","priceGlobal":"US$1,500–3,000/mo","deliverablesEn":["Custom brand pet mascot bible & recurring bilingual comedy formats","Automated monthly batch of cinema-grade vertical Reels + saveable carousels","Daily Story-ready vertical assets formatted for IG, TikTok & Shorts","Dedicated creative direction & monthly iteration cadence"],"deliverablesZh":["專屬品牌毛孩吉祥物設定集與系列雙語喜劇腳本模板","每月自動化批次產出電影感直式短劇 Reels＋收藏圖文","可直接發布至 IG / TikTok / Shorts 的每日限動素材包","專屬創意統籌與每月數據回饋優化節奏"]}],"inquiryTemplateEn":"Hi PawSoul Theater (@jiucaimiao.tw)! We'd love to explore a collaboration for [Brand/Product] — interested in: [Package Name]. Target launch window: [Month].","inquiryTemplateZh":"哈囉毛孩爆笑劇場 (@jiucaimiao.tw)！我們是 [品牌名稱]，想洽談 [產品] 的合作，對 [合作方案] 很有興趣，預計上線時間為 [月份]！"}},"live":{"followersCount":3595,"followersFormatted":"3,595+","mediaCount":38,"syncedDateUtc":"2026-12-15 UTC","syncedRaw":"2026-12-15T11:25:12.820998+00:00","username":"jiucaimiao.tw","sourceVerified":true}}</script>
 <script>
 (function(){
   "use strict";
@@ -614,16 +588,45 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
   const DATA = JSON.parse(document.getElementById("hub-data").textContent);
   const CFG = DATA.config;
   const LIVE = DATA.live;
+  const VIP_STORAGE_KEY = "pawsoul_vip_optin_v2";
+
+  function loadVipRecord(){
+    try {
+      const raw = window.localStorage.getItem(VIP_STORAGE_KEY);
+      return raw ? JSON.parse(raw) : null;
+    } catch(e) {
+      return null;
+    }
+  }
+
+  function saveVipRecord(rec){
+    try {
+      window.localStorage.setItem(VIP_STORAGE_KEY, JSON.stringify(rec));
+    } catch(e) {}
+  }
+
+  const savedVip = loadVipRecord();
 
   /* ================= STATE ================= */
   const state = {
     lang: "bi",
-    tab: "quiz",
     region: "tw",
     qIndex: 0,
     answers: [],
     resultCharId: null,
-    storyDataUrl: ""
+    previewKind: "story",
+    storyDataUrl: "",
+    wallpaperDataUrl: "",
+    vipContact: savedVip && savedVip.contact ? savedVip.contact : "",
+    vipUnlocked: Boolean(savedVip && savedVip.code),
+    customPackId: "mini_reel_pack",
+    customSpecies: "dog",
+    customVibe: "shiba",
+    customOccasion: "daily",
+    customPetName: "",
+    b2bPlanId: "pilot_2wk",
+    b2bCurrency: "tw",
+    b2bBrandName: ""
   };
 
   /* ================= CHARACTER PROFILES & QUIZ BANK ================= */
@@ -635,9 +638,11 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
       nameZh: "阿柴",
       archEn: "The Cozy Drama Critic",
       archZh: "軟爛系戲精吐槽王",
+      mantraEn: "5 More Minutes, Please.",
+      mantraZh: "再睡五分鐘就好。",
       accent: "#F5A64B",
       accent2: "#D87A32",
-      glow: "rgba(245,166,75,0.28)",
+      glow: "rgba(245,166,75,0.32)",
       diagEn: "You negotiate with alarms like a royal diplomat, serve 10/10 side-eye comedy, and hide the warmest, most loyal heart under that fluffy pride.",
       diagZh: "每天早上跟鬧鐘展開高規格外交談判，斜眼吐槽功力滿點，但嘴硬心軟、對重視的人比誰都溫暖講義氣！",
       stats: { snooze: 96, snack: 84, joy: 78, peace: 72 },
@@ -650,9 +655,11 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
       nameZh: "橘胖",
       archEn: "The Snack-Powered Philosopher",
       archZh: "零食驅動型暖心大橘",
+      mantraEn: "Snack Radar: 100% Online.",
+      mantraZh: "罐罐與零食雷達 100% 滿格。",
       accent: "#F07C4A",
       accent2: "#F5A64B",
-      glow: "rgba(240,124,74,0.28)",
+      glow: "rgba(240,124,74,0.32)",
       diagEn: "Your snack radar reaches across three city blocks. Every rough day melts away with cozy treats, good boba, and a soft blanket flop.",
       diagZh: "零食雷達方圓三公里零死角！深信人生沒有什麼煩惱是一頓療癒美食加滾棉被解決不了的，圓滾滾就是福氣！",
       stats: { snooze: 88, snack: 99, joy: 82, peace: 79 },
@@ -665,9 +672,11 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
       nameZh: "旺財",
       archEn: "The 200% Joy Generator",
       archZh: "200% 快樂永動小太陽",
+      mantraEn: "Today Is Gonna Be Awesome!",
+      mantraZh: "今天也用 200% 電力開心出發！",
       accent: "#F2C94C",
       accent2: "#F59E3D",
-      glow: "rgba(242,201,76,0.28)",
+      glow: "rgba(242,201,76,0.32)",
       diagEn: "One mention of 'weekend' launches your tail into helicopter mode. You hype up every group chat and turn tiny errands into epic adventures.",
       diagZh: "只要聽到「出去玩」或「開飯」，尾巴立刻啟動直升機模式！你是群組裡的氣氛救星，總能把平凡日常過成派對！",
       stats: { snooze: 42, snack: 91, joy: 99, peace: 68 },
@@ -680,9 +689,11 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
       nameZh: "佛豚",
       archEn: "The Unbothered Zen Master",
       archZh: "頭頂橘子的佛系療癒大師",
+      mantraEn: "Stay Calm. Keep Tangerine Balanced.",
+      mantraZh: "頭頂橘子，佛系療癒一整天。",
       accent: "#7BBF9E",
       accent2: "#5AA281",
-      glow: "rgba(123,191,158,0.28)",
+      glow: "rgba(123,191,158,0.32)",
       diagEn: "While everyone panics, you balance a tiny tangerine on your head and sip warm tea. Your calm aura helps stressed friends exhale and smile.",
       diagZh: "全世界兵荒馬亂時，你依然淡定頂著一顆小橘子喝熱茶。自帶療癒靜音結界，大家只要靠在你身邊就能瞬間回血！",
       stats: { snooze: 92, snack: 76, joy: 85, peace: 99 },
@@ -760,7 +771,7 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
     }
   ];
 
-  /* ================= HELPER UTILITIES ================= */
+  /* ================= HELPERS ================= */
   function esc(str){
     return String(str == null ? "" : str)
       .replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")
@@ -776,6 +787,11 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
     return `<span class="t-en">${esc(en)}</span><span class="t-sub-zh">${esc(zh)}</span>`;
   }
 
+  function fmtMoney(amount, currency){
+    const n = Math.max(0, Math.round(Number(amount) || 0)).toLocaleString("en-US");
+    return currency === "global" ? `US$${n}` : `NT$${n}`;
+  }
+
   let toastTimer = null;
   function showToast(en, zh){
     const el = document.getElementById("toast");
@@ -783,7 +799,7 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
     el.textContent = msg;
     el.classList.add("show");
     clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => el.classList.remove("show"), 2600);
+    toastTimer = setTimeout(() => el.classList.remove("show"), 2800);
   }
 
   function copyText(text, enMsg, zhMsg){
@@ -809,6 +825,15 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
     showToast(enMsg, zhMsg);
   }
 
+  function triggerDownload(dataUrl, filename){
+    const a = document.createElement("a");
+    a.href = dataUrl;
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+  }
+
   /* ================= INLINE SVG CHARACTER PORTRAITS ================= */
   function charSvg(id){
     if (id === "shiba") {
@@ -821,14 +846,12 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
         <polygon points="90,45 87,27 75,38" fill="#FFE6C9"/>
         <ellipse cx="60" cy="67" rx="39" ry="34" fill="url(#gShiba)" stroke="#2D1B0F" stroke-width="3"/>
         <path d="M23 70 C24 94 42 101 60 101 C78 101 96 94 97 70 C85 68 74 71 60 66 C46 71 35 68 23 70 Z" fill="#FFF4E4"/>
-        <ellipse cx="44" cy="54" rx="5.5" ry="3.2" fill="#FFF4E4"/>
-        <ellipse cx="76" cy="54" rx="5.5" ry="3.2" fill="#FFF4E4"/>
+        <ellipse cx="44" cy="54" rx="5.5" ry="3.2" fill="#FFF4E4"/><ellipse cx="76" cy="54" rx="5.5" ry="3.2" fill="#FFF4E4"/>
         <circle cx="44" cy="63" r="4.3" fill="#2A1B12"/><circle cx="45.5" cy="61.6" r="1.4" fill="#FFF"/>
         <circle cx="76" cy="63" r="4.3" fill="#2A1B12"/><circle cx="77.5" cy="61.6" r="1.4" fill="#FFF"/>
         <line x1="38" y1="57" x2="50" y2="59.5" stroke="#2A1B12" stroke-width="2.4" stroke-linecap="round"/>
         <line x1="82" y1="57" x2="70" y2="59.5" stroke="#2A1B12" stroke-width="2.4" stroke-linecap="round"/>
-        <ellipse cx="34" cy="74" rx="5.5" ry="3" fill="rgba(240,124,74,0.35)"/>
-        <ellipse cx="86" cy="74" rx="5.5" ry="3" fill="rgba(240,124,74,0.35)"/>
+        <ellipse cx="34" cy="74" rx="5.5" ry="3" fill="rgba(240,124,74,0.35)"/><ellipse cx="86" cy="74" rx="5.5" ry="3" fill="rgba(240,124,74,0.35)"/>
         <ellipse cx="60" cy="73" rx="6" ry="4.4" fill="#2A1B12"/>
         <path d="M51 82 Q60 88 70 81" fill="none" stroke="#2A1B12" stroke-width="2.6" stroke-linecap="round"/>
       </svg>`;
@@ -876,8 +899,7 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
       <ellipse cx="60" cy="79" rx="24" ry="15" fill="#B58963"/>
       <path d="M38 64 Q45 59 52 64" fill="none" stroke="#281A10" stroke-width="3" stroke-linecap="round"/>
       <path d="M68 64 Q75 59 82 64" fill="none" stroke="#281A10" stroke-width="3" stroke-linecap="round"/>
-      <ellipse cx="36" cy="73" rx="5.5" ry="3" fill="rgba(240,124,74,0.34)"/>
-      <ellipse cx="84" cy="73" rx="5.5" ry="3" fill="rgba(240,124,74,0.34)"/>
+      <ellipse cx="36" cy="73" rx="5.5" ry="3" fill="rgba(240,124,74,0.34)"/><ellipse cx="84" cy="73" rx="5.5" ry="3" fill="rgba(240,124,74,0.34)"/>
       <circle cx="54" cy="76" r="2.2" fill="#281A10"/><circle cx="66" cy="76" r="2.2" fill="#281A10"/>
       <path d="M55 83 Q60 88 65 83" fill="none" stroke="#281A10" stroke-width="2.5" stroke-linecap="round"/>
       <circle cx="60" cy="31" r="12.5" fill="#F59B38" stroke="#281A10" stroke-width="2.6"/>
@@ -897,7 +919,7 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
     return icons[kind] || icons.treats;
   }
 
-  /* ================= CANVAS 1080x1920 IG STORY CARD GENERATOR ================= */
+  /* ================= CANVAS 1080x1920 GENERATORS (STORY + PHONE WALLPAPER) ================= */
   function wrapLines(ctx, text, maxWidth, maxLines){
     const lines = [];
     let current = "";
@@ -942,45 +964,35 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
     ctx.lineCap = "round";
 
     if (charId === "shiba") {
-      // Ears
       ctx.fillStyle = "#E68D37"; ctx.strokeStyle = "#2D1B0F"; ctx.lineWidth = 4;
       ctx.beginPath(); ctx.moveTo(-72,-16); ctx.lineTo(-60,-84); ctx.lineTo(-16,-48); ctx.closePath(); ctx.fill(); ctx.stroke();
       ctx.beginPath(); ctx.moveTo(72,-16); ctx.lineTo(60,-84); ctx.lineTo(16,-48); ctx.closePath(); ctx.fill(); ctx.stroke();
       ctx.fillStyle = "#FFE6C9";
       ctx.beginPath(); ctx.moveTo(-60,-30); ctx.lineTo(-54,-66); ctx.lineTo(-30,-44); ctx.closePath(); ctx.fill();
       ctx.beginPath(); ctx.moveTo(60,-30); ctx.lineTo(54,-66); ctx.lineTo(30,-44); ctx.closePath(); ctx.fill();
-      // Face
       const g = ctx.createRadialGradient(0,-15,10,0,10,92);
       g.addColorStop(0,"#FFD494"); g.addColorStop(1,"#E48A34");
       ctx.fillStyle = g;
       ctx.beginPath(); ctx.ellipse(0,14,78,68,0,0,Math.PI*2); ctx.fill(); ctx.stroke();
-      // Cream cheeks
       ctx.fillStyle = "#FFF4E4";
       ctx.beginPath();
       ctx.moveTo(-74,20); ctx.bezierCurveTo(-72,68,-36,82,0,82);
-      ctx.bezierCurveTo(36,82,72,68,74,20);
-      ctx.bezierCurveTo(50,16,28,22,0,12);
-      ctx.bezierCurveTo(-28,22,-50,16,-74,20);
-      ctx.fill();
-      // Eyebrow dots
+      ctx.bezierCurveTo(36,82,72,68,74,20); ctx.bezierCurveTo(50,16,28,22,0,12);
+      ctx.bezierCurveTo(-28,22,-50,16,-74,20); ctx.fill();
       ctx.beginPath(); ctx.ellipse(-32,-12,11,6.5,0,0,Math.PI*2); ctx.fill();
       ctx.beginPath(); ctx.ellipse(32,-12,11,6.5,0,0,Math.PI*2); ctx.fill();
-      // Eyes
       ctx.fillStyle = "#2A1B12";
       ctx.beginPath(); ctx.arc(-32,6,8.5,0,Math.PI*2); ctx.fill();
       ctx.beginPath(); ctx.arc(32,6,8.5,0,Math.PI*2); ctx.fill();
       ctx.fillStyle = "#FFFFFF";
       ctx.beginPath(); ctx.arc(-29,3,2.8,0,Math.PI*2); ctx.fill();
       ctx.beginPath(); ctx.arc(35,3,2.8,0,Math.PI*2); ctx.fill();
-      // Expressive brows
       ctx.strokeStyle = "#2A1B12"; ctx.lineWidth = 4.5;
       ctx.beginPath(); ctx.moveTo(-44,-6); ctx.lineTo(-20,-1); ctx.stroke();
       ctx.beginPath(); ctx.moveTo(44,-6); ctx.lineTo(20,-1); ctx.stroke();
-      // Blush
       ctx.fillStyle = "rgba(240,124,74,0.36)";
       ctx.beginPath(); ctx.ellipse(-52,28,11,6,0,0,Math.PI*2); ctx.fill();
       ctx.beginPath(); ctx.ellipse(52,28,11,6,0,0,Math.PI*2); ctx.fill();
-      // Nose & smirk
       ctx.fillStyle = "#2A1B12";
       ctx.beginPath(); ctx.ellipse(0,26,12,8.5,0,0,Math.PI*2); ctx.fill();
       ctx.beginPath(); ctx.moveTo(-18,44); ctx.quadraticCurveTo(0,56,20,42); ctx.stroke();
@@ -997,8 +1009,7 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
       ctx.beginPath(); ctx.ellipse(0,16,82,68,0,0,Math.PI*2); ctx.fill(); ctx.stroke();
       ctx.strokeStyle = "#B94B1A"; ctx.lineWidth = 6.5;
       ctx.beginPath(); ctx.moveTo(-16,-50); ctx.lineTo(-12,-26); ctx.moveTo(0,-52); ctx.lineTo(0,-24); ctx.moveTo(16,-50); ctx.lineTo(12,-26); ctx.stroke();
-      ctx.fillStyle = "#FFF3E5";
-      ctx.beginPath(); ctx.ellipse(0,44,44,30,0,0,Math.PI*2); ctx.fill();
+      ctx.fillStyle = "#FFF3E5"; ctx.beginPath(); ctx.ellipse(0,44,44,30,0,0,Math.PI*2); ctx.fill();
       ctx.fillStyle = "#2A1810";
       ctx.beginPath(); ctx.arc(-32,8,10.5,0,Math.PI*2); ctx.fill();
       ctx.beginPath(); ctx.arc(32,8,10.5,0,Math.PI*2); ctx.fill();
@@ -1020,31 +1031,25 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
       g.addColorStop(0,"#FFE892"); g.addColorStop(1,"#E8A938");
       ctx.fillStyle = g;
       ctx.beginPath(); ctx.ellipse(0,8,72,68,0,0,Math.PI*2); ctx.fill(); ctx.stroke();
-      ctx.fillStyle = "#FFF6DC";
-      ctx.beginPath(); ctx.ellipse(0,34,44,34,0,0,Math.PI*2); ctx.fill();
+      ctx.fillStyle = "#FFF6DC"; ctx.beginPath(); ctx.ellipse(0,34,44,34,0,0,Math.PI*2); ctx.fill();
       ctx.fillStyle = "#2A1C0E";
       ctx.beginPath(); ctx.arc(-30,-4,9.5,0,Math.PI*2); ctx.fill();
       ctx.beginPath(); ctx.arc(30,-4,9.5,0,Math.PI*2); ctx.fill();
       ctx.fillStyle = "#FFFFFF";
       ctx.beginPath(); ctx.arc(-26.5,-7.5,3.5,0,Math.PI*2); ctx.fill();
       ctx.beginPath(); ctx.arc(33.5,-7.5,3.5,0,Math.PI*2); ctx.fill();
-      ctx.fillStyle = "#2A1C0E";
-      ctx.beginPath(); ctx.ellipse(0,20,13,9.5,0,0,Math.PI*2); ctx.fill();
+      ctx.fillStyle = "#2A1C0E"; ctx.beginPath(); ctx.ellipse(0,20,13,9.5,0,0,Math.PI*2); ctx.fill();
       ctx.fillStyle = "#F27C7C"; ctx.strokeStyle = "#2A1C0E"; ctx.lineWidth = 3.8;
       ctx.beginPath(); ctx.moveTo(-10,44); ctx.quadraticCurveTo(0,70,10,44); ctx.closePath(); ctx.fill(); ctx.stroke();
-      ctx.lineWidth = 4.8;
-      ctx.beginPath(); ctx.moveTo(-22,38); ctx.quadraticCurveTo(0,56,22,38); ctx.stroke();
+      ctx.lineWidth = 4.8; ctx.beginPath(); ctx.moveTo(-22,38); ctx.quadraticCurveTo(0,56,22,38); ctx.stroke();
     } else {
-      // Zenbara with tangerine on head
       ctx.fillStyle = "#8C6140"; ctx.strokeStyle = "#281A10"; ctx.lineWidth = 4;
       ctx.beginPath(); ctx.arc(-56,-24,18,0,Math.PI*2); ctx.fill(); ctx.stroke();
       ctx.beginPath(); ctx.arc(56,-24,18,0,Math.PI*2); ctx.fill(); ctx.stroke();
       const g = ctx.createRadialGradient(0,-10,14,0,18,90);
       g.addColorStop(0,"#D3AA82"); g.addColorStop(1,"#936846");
-      ctx.fillStyle = g;
-      roundRectPath(ctx,-74,-36,148,116,58); ctx.fill(); ctx.stroke();
-      ctx.fillStyle = "#B58963";
-      ctx.beginPath(); ctx.ellipse(0,38,48,30,0,0,Math.PI*2); ctx.fill();
+      ctx.fillStyle = g; roundRectPath(ctx,-74,-36,148,116,58); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = "#B58963"; ctx.beginPath(); ctx.ellipse(0,38,48,30,0,0,Math.PI*2); ctx.fill();
       ctx.strokeStyle = "#281A10"; ctx.lineWidth = 5.5;
       ctx.beginPath(); ctx.moveTo(-44,8); ctx.quadraticCurveTo(-30,-2,-16,8); ctx.stroke();
       ctx.beginPath(); ctx.moveTo(16,8); ctx.quadraticCurveTo(30,-2,44,8); ctx.stroke();
@@ -1054,9 +1059,7 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
       ctx.fillStyle = "#281A10";
       ctx.beginPath(); ctx.arc(-12,32,4.4,0,Math.PI*2); ctx.fill();
       ctx.beginPath(); ctx.arc(12,32,4.4,0,Math.PI*2); ctx.fill();
-      ctx.lineWidth = 4.6;
-      ctx.beginPath(); ctx.moveTo(-10,46); ctx.quadraticCurveTo(0,56,10,46); ctx.stroke();
-      // Tangerine + leaf
+      ctx.lineWidth = 4.6; ctx.beginPath(); ctx.moveTo(-10,46); ctx.quadraticCurveTo(0,56,10,46); ctx.stroke();
       ctx.fillStyle = "#F59B38"; ctx.strokeStyle = "#281A10"; ctx.lineWidth = 4;
       ctx.beginPath(); ctx.arc(0,-58,25,0,Math.PI*2); ctx.fill(); ctx.stroke();
       ctx.save(); ctx.translate(12,-82); ctx.rotate(-0.42);
@@ -1074,45 +1077,22 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
     canvas.height = 1920;
     const ctx = canvas.getContext("2d");
 
-    // 1. Background editorial gradient
     const bg = ctx.createLinearGradient(0, 0, 1080, 1920);
-    bg.addColorStop(0, "#1A1411");
-    bg.addColorStop(0.5, "#120E0C");
-    bg.addColorStop(1, "#0C0908");
-    ctx.fillStyle = bg;
-    ctx.fillRect(0, 0, 1080, 1920);
+    bg.addColorStop(0, "#1A1411"); bg.addColorStop(0.5, "#120E0C"); bg.addColorStop(1, "#0C0908");
+    ctx.fillStyle = bg; ctx.fillRect(0, 0, 1080, 1920);
 
-    // Warm radial aurora behind mascot
     const halo = ctx.createRadialGradient(540, 500, 40, 540, 500, 520);
-    halo.addColorStop(0, ch.glow);
-    halo.addColorStop(0.6, "rgba(245,166,75,0.06)");
-    halo.addColorStop(1, "rgba(0,0,0,0)");
-    ctx.fillStyle = halo;
-    ctx.fillRect(0, 0, 1080, 1100);
+    halo.addColorStop(0, ch.glow); halo.addColorStop(0.6, "rgba(245,166,75,0.06)"); halo.addColorStop(1, "rgba(0,0,0,0)");
+    ctx.fillStyle = halo; ctx.fillRect(0, 0, 1080, 1100);
 
-    // Subtle secondary glow near footer
-    const halo2 = ctx.createRadialGradient(540, 1740, 20, 540, 1740, 420);
-    halo2.addColorStop(0, "rgba(245,166,75,0.14)");
-    halo2.addColorStop(1, "rgba(0,0,0,0)");
-    ctx.fillStyle = halo2;
-    ctx.fillRect(0, 1280, 1080, 640);
-
-    // Editorial outer frosted frame
     roundRectPath(ctx, 42, 42, 996, 1836, 56);
-    ctx.strokeStyle = "rgba(255,234,210,0.14)";
-    ctx.lineWidth = 3;
-    ctx.stroke();
+    ctx.strokeStyle = "rgba(255,234,210,0.14)"; ctx.lineWidth = 3; ctx.stroke();
 
-    // 2. Header Pill
     roundRectPath(ctx, 210, 96, 660, 74, 37);
-    ctx.fillStyle = "rgba(255,238,220,0.08)";
-    ctx.fill();
-    ctx.strokeStyle = "rgba(255,232,208,0.18)";
-    ctx.lineWidth = 2;
-    ctx.stroke();
+    ctx.fillStyle = "rgba(255,238,220,0.08)"; ctx.fill();
+    ctx.strokeStyle = "rgba(255,232,208,0.18)"; ctx.lineWidth = 2; ctx.stroke();
 
-    ctx.textAlign = "center";
-    ctx.textBaseline = "middle";
+    ctx.textAlign = "center"; ctx.textBaseline = "middle";
     ctx.fillStyle = "#FAF5EE";
     ctx.font = '700 28px ui-rounded, "SF Pro Rounded", "PingFang TC", system-ui, sans-serif';
     ctx.fillText("PAWSOUL THEATER  •  毛孩爆笑劇場", 540, 134);
@@ -1121,20 +1101,13 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
     ctx.font = '800 24px ui-rounded, "SF Pro Rounded", "PingFang TC", system-ui, sans-serif';
     ctx.fillText("15S SOUL-ANIMAL QUIZ  ·  15 秒靈魂毛孩結果", 540, 216);
 
-    // 3. Hero Mascot Medallion
     ctx.save();
-    ctx.beginPath();
-    ctx.arc(540, 466, 204, 0, Math.PI * 2);
-    ctx.fillStyle = "rgba(38,31,26,0.86)";
-    ctx.fill();
-    ctx.lineWidth = 6;
-    ctx.strokeStyle = ch.accent;
-    ctx.stroke();
+    ctx.beginPath(); ctx.arc(540, 466, 204, 0, Math.PI * 2);
+    ctx.fillStyle = "rgba(38,31,26,0.86)"; ctx.fill();
+    ctx.lineWidth = 6; ctx.strokeStyle = ch.accent; ctx.stroke();
     ctx.restore();
-
     drawCanvasMascot(ctx, ch.id, 540, 474, 1.85);
 
-    // 4. Title & Archetype
     ctx.fillStyle = "#CBBFB3";
     ctx.font = '700 28px ui-rounded, "SF Pro Rounded", "PingFang TC", system-ui, sans-serif';
     ctx.fillText("YOUR SOUL ANIMAL  /  你的靈魂毛孩", 540, 728);
@@ -1144,27 +1117,19 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
     ctx.fillText(`${ch.nameEn}  ${ch.nameZh}`, 540, 816);
 
     roundRectPath(ctx, 130, 872, 820, 66, 33);
-    ctx.fillStyle = "rgba(245,166,75,0.15)";
-    ctx.fill();
-    ctx.strokeStyle = ch.accent;
-    ctx.lineWidth = 2;
-    ctx.stroke();
+    ctx.fillStyle = "rgba(245,166,75,0.15)"; ctx.fill();
+    ctx.strokeStyle = ch.accent; ctx.lineWidth = 2; ctx.stroke();
     ctx.fillStyle = "#FFE3BE";
     ctx.font = '700 30px ui-rounded, "SF Pro Rounded", "PingFang TC", system-ui, sans-serif';
     ctx.fillText(`${ch.archEn} · ${ch.archZh}`, 540, 906);
 
-    // 5. Diagnosis Frosted Card
     roundRectPath(ctx, 88, 968, 904, 224, 34);
-    ctx.fillStyle = "rgba(42,34,29,0.82)";
-    ctx.fill();
-    ctx.strokeStyle = "rgba(255,232,208,0.12)";
-    ctx.lineWidth = 2;
-    ctx.stroke();
+    ctx.fillStyle = "rgba(42,34,29,0.82)"; ctx.fill();
+    ctx.strokeStyle = "rgba(255,232,208,0.12)"; ctx.lineWidth = 2; ctx.stroke();
 
     ctx.fillStyle = "#FAF5EE";
     ctx.font = '600 28px -apple-system, "PingFang TC", "Noto Sans TC", sans-serif';
-    const zhLines = wrapLines(ctx, ch.diagZh, 824, 2);
-    zhLines.forEach((line, i) => ctx.fillText(line, 540, 1016 + i * 40));
+    wrapLines(ctx, ch.diagZh, 824, 2).forEach((line, i) => ctx.fillText(line, 540, 1016 + i * 40));
 
     ctx.fillStyle = "#CBBFB3";
     ctx.font = '500 23px -apple-system, "SF Pro Text", sans-serif';
@@ -1172,60 +1137,135 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
     const enBaseY = enLines.length >= 3 ? 1104 : 1114;
     enLines.forEach((line, i) => ctx.fillText(line, 540, enBaseY + i * 32));
 
-    // 6. Four Percentage Stat Bars
-    const barStartY = 1236;
-    const barGap = 76;
+    const barStartY = 1236, barGap = 76;
     STAT_META.forEach((st, idx) => {
       const val = ch.stats[st.key];
       const y = barStartY + idx * barGap;
-      ctx.textAlign = "left";
-      ctx.fillStyle = "#FAF5EE";
+      ctx.textAlign = "left"; ctx.fillStyle = "#FAF5EE";
       ctx.font = '700 26px ui-rounded, "SF Pro Rounded", "PingFang TC", sans-serif';
       ctx.fillText(`${st.en}  ${st.zh}`, 96, y);
-
-      ctx.textAlign = "right";
-      ctx.fillStyle = ch.accent;
+      ctx.textAlign = "right"; ctx.fillStyle = ch.accent;
       ctx.font = '800 28px ui-rounded, "SF Pro Rounded", sans-serif';
       ctx.fillText(`${val}%`, 984, y);
-
       roundRectPath(ctx, 96, y + 20, 888, 22, 11);
-      ctx.fillStyle = "rgba(255,237,218,0.10)";
-      ctx.fill();
-
+      ctx.fillStyle = "rgba(255,237,218,0.10)"; ctx.fill();
       const fillW = Math.max(44, Math.round(888 * (val / 100)));
       const barGrad = ctx.createLinearGradient(96, 0, 96 + fillW, 0);
-      barGrad.addColorStop(0, ch.accent2);
-      barGrad.addColorStop(1, ch.accent);
+      barGrad.addColorStop(0, ch.accent2); barGrad.addColorStop(1, ch.accent);
       roundRectPath(ctx, 96, y + 20, fillW, 22, 11);
-      ctx.fillStyle = barGrad;
-      ctx.fill();
+      ctx.fillStyle = barGrad; ctx.fill();
     });
 
-    // 7. Bestie Match Pill
     roundRectPath(ctx, 118, 1554, 844, 86, 43);
-    ctx.fillStyle = "rgba(123,191,158,0.16)";
-    ctx.fill();
-    ctx.strokeStyle = "rgba(123,191,158,0.44)";
-    ctx.lineWidth = 2.5;
-    ctx.stroke();
-
-    ctx.textAlign = "center";
-    ctx.fillStyle = "#DDF8EA";
+    ctx.fillStyle = "rgba(123,191,158,0.16)"; ctx.fill();
+    ctx.strokeStyle = "rgba(123,191,158,0.44)"; ctx.lineWidth = 2.5; ctx.stroke();
+    ctx.textAlign = "center"; ctx.fillStyle = "#DDF8EA";
     ctx.font = '700 28px ui-rounded, "SF Pro Rounded", "PingFang TC", sans-serif';
     ctx.fillText(`BESTIE MATCH: Tag your ${bestie.nameEn} ${bestie.nameZh} bestie!`, 540, 1598);
 
-    // 8. Brand Footer Stamp
-    ctx.strokeStyle = "rgba(255,232,208,0.14)";
-    ctx.lineWidth = 2;
+    ctx.strokeStyle = "rgba(255,232,208,0.14)"; ctx.lineWidth = 2;
     ctx.beginPath(); ctx.moveTo(140, 1690); ctx.lineTo(940, 1690); ctx.stroke();
-
     ctx.fillStyle = "#F5A64B";
     ctx.font = '800 46px ui-rounded, "SF Pro Rounded", sans-serif';
     ctx.fillText(CFG.brand.handle, 540, 1756);
-
     ctx.fillStyle = "#CBBFB3";
     ctx.font = '600 26px ui-rounded, "SF Pro Rounded", "PingFang TC", sans-serif';
     ctx.fillText("PawSoul Theater • Take the 15s Quiz via Bio Link!", 540, 1814);
+
+    return canvas.toDataURL("image/png");
+  }
+
+  function renderWallpaperCanvas(charId){
+    const ch = CHARS[charId] || CHARS.shiba;
+    const canvas = document.createElement("canvas");
+    canvas.width = 1080;
+    canvas.height = 1920;
+    const ctx = canvas.getContext("2d");
+
+    // Lock-screen friendly warm cinematic gradient (clean top area for phone clock)
+    const bg = ctx.createLinearGradient(0, 0, 1080, 1920);
+    bg.addColorStop(0, "#1E1713");
+    bg.addColorStop(0.45, "#15100D");
+    bg.addColorStop(1, "#0B0907");
+    ctx.fillStyle = bg;
+    ctx.fillRect(0, 0, 1080, 1920);
+
+    // Ambient character aura centered lower for lock-screen aesthetics
+    const aura1 = ctx.createRadialGradient(540, 960, 60, 540, 960, 580);
+    aura1.addColorStop(0, ch.glow);
+    aura1.addColorStop(0.55, "rgba(245,166,75,0.08)");
+    aura1.addColorStop(1, "rgba(0,0,0,0)");
+    ctx.fillStyle = aura1;
+    ctx.fillRect(0, 320, 1080, 1280);
+
+    const aura2 = ctx.createRadialGradient(220, 340, 20, 220, 340, 380);
+    aura2.addColorStop(0, "rgba(255,232,190,0.08)");
+    aura2.addColorStop(1, "rgba(0,0,0,0)");
+    ctx.fillStyle = aura2;
+    ctx.fillRect(0, 0, 760, 760);
+
+    // Subtle floating sparkles & dots
+    const stars = [
+      [175, 560, 9], [905, 620, 11], [230, 1270, 8], [860, 1220, 10],
+      [150, 940, 6], [935, 910, 7], [310, 670, 5], [770, 690, 6]
+    ];
+    ctx.fillStyle = ch.accent;
+    stars.forEach(([sx, sy, sr]) => {
+      ctx.save();
+      ctx.globalAlpha = 0.45;
+      ctx.beginPath();
+      ctx.moveTo(sx, sy - sr * 2.1);
+      ctx.quadraticCurveTo(sx + sr * 0.35, sy - sr * 0.35, sx + sr * 2.1, sy);
+      ctx.quadraticCurveTo(sx + sr * 0.35, sy + sr * 0.35, sx, sy + sr * 2.1);
+      ctx.quadraticCurveTo(sx - sr * 0.35, sy + sr * 0.35, sx - sr * 2.1, sy);
+      ctx.quadraticCurveTo(sx - sr * 0.35, sy - sr * 0.35, sx, sy - sr * 2.1);
+      ctx.fill();
+      ctx.restore();
+    });
+
+    // Subtle decorative concentric rings behind mascot
+    ctx.save();
+    ctx.strokeStyle = "rgba(255,236,214,0.10)";
+    ctx.lineWidth = 3;
+    ctx.beginPath(); ctx.arc(540, 940, 336, 0, Math.PI * 2); ctx.stroke();
+    ctx.strokeStyle = ch.accent;
+    ctx.globalAlpha = 0.52;
+    ctx.lineWidth = 5;
+    ctx.beginPath(); ctx.arc(540, 940, 286, 0, Math.PI * 2); ctx.stroke();
+    ctx.restore();
+
+    // Inner medallion
+    ctx.save();
+    ctx.beginPath(); ctx.arc(540, 940, 266, 0, Math.PI * 2);
+    ctx.fillStyle = "rgba(32,26,22,0.88)"; ctx.fill();
+    ctx.restore();
+
+    // Large crisp character mascot
+    drawCanvasMascot(ctx, ch.id, 540, 950, 2.45);
+
+    // Character Name & Minimalist Bilingual Mantra Pill
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillStyle = "#FAF5EE";
+    ctx.font = '800 68px ui-rounded, "SF Pro Rounded", "PingFang TC", system-ui, sans-serif';
+    ctx.fillText(`${ch.nameEn}  ${ch.nameZh}`, 540, 1345);
+
+    roundRectPath(ctx, 130, 1410, 820, 128, 36);
+    ctx.fillStyle = "rgba(40,32,27,0.80)"; ctx.fill();
+    ctx.strokeStyle = "rgba(255,232,208,0.18)"; ctx.lineWidth = 2; ctx.stroke();
+
+    ctx.fillStyle = ch.accent;
+    ctx.font = '700 32px ui-rounded, "SF Pro Rounded", "PingFang TC", system-ui, sans-serif';
+    ctx.fillText(ch.mantraZh, 540, 1455);
+
+    ctx.fillStyle = "#D4C8BC";
+    ctx.font = '600 25px -apple-system, "SF Pro Text", sans-serif';
+    ctx.fillText(ch.mantraEn, 540, 1502);
+
+    // Clean bottom watermark clear of iOS lock-screen icons
+    ctx.fillStyle = "rgba(250,245,238,0.45)";
+    ctx.font = '700 24px ui-rounded, "SF Pro Rounded", sans-serif';
+    ctx.fillText(`PAWSOUL THEATER  ·  ${CFG.brand.handle}`, 540, 1786);
 
     return canvas.toDataURL("image/png");
   }
@@ -1258,22 +1298,38 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
     const el = document.getElementById("heroCastStrip");
     el.innerHTML = ["shiba","ginger","sunny","zenbara"].map(id => {
       const c = CHARS[id];
-      return `<div class="cast-mini" title="${esc(c.nameEn)} ${esc(c.nameZh)}">
+      return `<a class="cast-mini" href="#quiz" title="${esc(c.nameEn)} ${esc(c.nameZh)}">
         ${charSvg(id)}
         <div class="cast-mini-name">${esc(c.nameEn)}</div>
         <span class="cast-mini-sub">${esc(c.nameZh)}</span>
-      </div>`;
+      </a>`;
     }).join("");
   }
 
-  /* ================= RENDER TAB 1: QUIZ ================= */
+  /* ================= RENDER SECTION 1: QUIZ + WALLPAPER + VIP OPT-IN ================= */
+  function buildVipMessage(ch){
+    const vip = CFG.vipWallpaperDrop;
+    const contactStr = state.vipContact.trim() || "(my IG account)";
+    const soulStr = `${ch.nameEn} ${ch.nameZh}`;
+    if (state.lang === "zh") {
+      return vip.dmTemplateZh.replace("[Soul Animal]", soulStr).replace("[Contact]", contactStr);
+    }
+    return vip.dmTemplateEn.replace("[Soul Animal]", soulStr).replace("[Contact]", contactStr);
+  }
+
   function renderQuiz(){
     const root = document.getElementById("quizContainer");
+    const vip = CFG.vipWallpaperDrop;
+    const contact = CFG.brand.contact;
+
     if (state.resultCharId) {
       const ch = CHARS[state.resultCharId];
       const bestie = CHARS[ch.bestieId];
       state.storyDataUrl = renderStoryCanvas(ch.id);
+      state.wallpaperDataUrl = renderWallpaperCanvas(ch.id);
+      const previewUrl = state.previewKind === "wallpaper" ? state.wallpaperDataUrl : state.storyDataUrl;
       const bestieShareLine = `I got ${ch.emoji} ${ch.nameEn} (${ch.nameZh}) on PawSoul Theater's 15s Soul-Animal Quiz! Tagging my ${bestie.emoji} ${bestie.nameEn} (${bestie.nameZh}) bestie — take it via ${CFG.brand.handle}!`;
+      const vipMsg = buildVipMessage(ch);
 
       root.innerHTML = `
         <div class="result-grid">
@@ -1307,7 +1363,7 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
                 ${charSvg(bestie.id)}
                 <div>
                   <div style="font-size:11.5px;font-weight:800;color:var(--sage);letter-spacing:0.05em">BESTIE MATCH</div>
-                  <div style="font-weight:700;font-size:14.5px">
+                  <div style="font-weight:700;font-size:14px">
                     ${biInline(`Tag your ${bestie.emoji} ${bestie.nameEn} bestie!`, `快標記你的 ${bestie.emoji} ${bestie.nameZh} 閨蜜！`, " · ")}
                   </div>
                 </div>
@@ -1322,41 +1378,105 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
                 <span>📸</span>
                 <span>${biInline("Download 1080×1920 IG Story PNG", "下載 1080×1920 IG 限動結果卡", " · ")}</span>
               </button>
+              <button class="btn-sage" type="button" id="downloadWallpaperBtn">
+                <span>📱</span>
+                <span>${biInline(vip.wallpaperBtnEn, vip.wallpaperBtnZh, "｜")}</span>
+              </button>
               <button class="btn-glass" type="button" id="retakeQuizBtn">
                 <span>🔄</span>
                 <span>${biInline("Retake Quiz", "再測一次", "/")}</span>
               </button>
-              <button class="btn-glass" type="button" data-jump-tab="picks">
-                <span>🛍️</span>
-                <span>${biInline("Cozy Picks", "逛療癒選物", "/")}</span>
-              </button>
+              <a class="btn-glass" href="#custom-pet">
+                <span>✨</span>
+                <span>${biInline("Make My Pet a Star", "客製我家毛孩", "/")}</span>
+              </a>
             </div>
           </div>
 
           <div class="story-preview-panel">
-            <div style="font-size:12px;font-weight:800;color:var(--amber);letter-spacing:0.06em;margin-bottom:10px">
-              ${biInline("IG STORY CARD (1080×1920)", "專屬限動卡即時預覽", " · ")}
+            <div class="preview-toggle" role="group" aria-label="Canvas preview switch">
+              <button class="preview-btn ${state.previewKind === "story" ? "active" : ""}" type="button" data-preview-kind="story">
+                ${biInline("IG Story", "限動卡", " / ")}
+              </button>
+              <button class="preview-btn ${state.previewKind === "wallpaper" ? "active" : ""}" type="button" data-preview-kind="wallpaper">
+                ${biInline("Phone Wallpaper", "手機桌布", " / ")}
+              </button>
             </div>
             <div class="story-preview-frame">
-              <img id="storyPreviewImg" src="${state.storyDataUrl}" alt="PawSoul Theater 1080x1920 IG Story Result Card">
+              <img id="storyPreviewImg" src="${previewUrl}" alt="PawSoul Theater 1080x1920 Result Graphic">
             </div>
             <p class="story-hint">
-              ${biBlock("Ready to post! Tap Download or long-press the card to save to Photos & tag @jiucaimiao.tw.", "點選下載按鈕或長按上方卡片存入相簿，發限動標記 @jiucaimiao.tw！")}
+              ${biBlock("Both 1080×1920 Story Card & Phone Wallpaper are free! Tap Download or long-press image to save.", "限動卡與手機桌布皆為 1080×1920 免費下載！點擊下載按鈕或長按圖片即可存入相簿。")}
             </p>
           </div>
+        </div>
+
+        <!-- VIP Freebie & Sticker Drop Opt-In -->
+        <div class="vip-optin-card" id="vipOptinBox">
+          <div class="section-kicker" style="color:#9CE2BE">🎁 ${biInline("VIP FREEBIE & VOL.1 STICKER DROP", "VIP 免費桌布與 Vol.1 貼圖首發通知", " • ")}</div>
+          <h3 style="margin:0 0 6px;font-family:var(--font-display);font-size:19px">${biBlock(vip.titleEn, vip.titleZh)}</h3>
+          <p style="margin:0;font-size:13.5px;color:var(--text-2)">${biBlock(vip.subtitleEn, vip.subtitleZh)}</p>
+
+          <div class="vip-row">
+            <input class="text-input" id="vipContactInput" type="text" value="${esc(state.vipContact)}" placeholder="@your_ig or email (optional)｜輸入 IG 帳號或 Email（選填）" aria-label="Optional IG handle or email for VIP drop">
+            <button class="btn-primary" type="button" id="unlockVipBtn">
+              <span>🔓</span>
+              <span>${biInline(vip.unlockBtnEn, vip.unlockBtnZh, "｜")}</span>
+            </button>
+          </div>
+
+          ${state.vipUnlocked ? `
+            <div class="vip-unlocked-bar">
+              <div>
+                <div style="font-size:12px;color:#9CE2BE;font-weight:700;margin-bottom:4px">
+                  ✓ ${biInline("VIP Unlocked & saved on this device!", "VIP 暗號已解鎖並儲存在此裝置！", " · ")}
+                </div>
+                <span class="vip-code-pill">🎟️ ${esc(vip.code)}</span>
+              </div>
+              <div style="display:flex;flex-wrap:wrap;gap:8px">
+                <a class="btn-sage" href="${esc(contact.instagramDmUrl)}" target="_blank" rel="noopener noreferrer" style="padding:9px 14px;font-size:12.5px">
+                  💌 ${biInline(`DM ${contact.instagramHandle}`, `私訊 ${contact.instagramHandle}`, " / ")} ↗
+                </a>
+                ${contact.contactEmail ? `
+                  <a class="btn-glass" href="mailto:${esc(contact.contactEmail)}?subject=${encodeURIComponent("PawSoul VIP Drop: " + vip.code)}&body=${encodeURIComponent(vipMsg)}" style="padding:9px 13px;font-size:12.5px">
+                    ✉️ ${biInline("Email Alert", "寄信登記", " / ")}
+                  </a>
+                ` : ""}
+              </div>
+            </div>
+          ` : ""}
         </div>
       `;
 
       document.getElementById("downloadStoryBtn").addEventListener("click", () => {
         const pngUrl = renderStoryCanvas(ch.id);
         state.storyDataUrl = pngUrl;
-        const a = document.createElement("a");
-        a.href = pngUrl;
-        a.download = `pawsoul-story-${ch.id}-1080x1920.png`;
-        document.body.appendChild(a);
-        a.click();
-        document.body.removeChild(a);
+        triggerDownload(pngUrl, `pawsoul-story-${ch.id}-1080x1920.png`);
         showToast("1080×1920 IG Story Card downloaded!", "1080×1920 IG 限動卡已下載！");
+      });
+
+      document.getElementById("downloadWallpaperBtn").addEventListener("click", () => {
+        const wpUrl = renderWallpaperCanvas(ch.id);
+        state.wallpaperDataUrl = wpUrl;
+        state.previewKind = "wallpaper";
+        const img = document.getElementById("storyPreviewImg");
+        if (img) img.src = wpUrl;
+        root.querySelectorAll("[data-preview-kind]").forEach(b => {
+          b.classList.toggle("active", b.getAttribute("data-preview-kind") === "wallpaper");
+        });
+        triggerDownload(wpUrl, `pawsoul-wallpaper-${ch.id}-1080x1920.png`);
+        showToast("Free 1080×1920 Phone Wallpaper downloaded!", "免費 1080×1920 專屬手機桌布已下載！");
+      });
+
+      root.querySelectorAll("[data-preview-kind]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.previewKind = btn.getAttribute("data-preview-kind");
+          const img = document.getElementById("storyPreviewImg");
+          if (img) img.src = state.previewKind === "wallpaper" ? state.wallpaperDataUrl : state.storyDataUrl;
+          root.querySelectorAll("[data-preview-kind]").forEach(b => {
+            b.classList.toggle("active", b.getAttribute("data-preview-kind") === state.previewKind);
+          });
+        });
       });
 
       document.getElementById("copyBestieBtn").addEventListener("click", () => {
@@ -1367,10 +1487,34 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
         state.qIndex = 0;
         state.answers = [];
         state.resultCharId = null;
+        state.previewKind = "story";
         renderQuiz();
       });
 
-      bindJumpButtons(root);
+      const vipInput = document.getElementById("vipContactInput");
+      if (vipInput) {
+        vipInput.addEventListener("input", () => { state.vipContact = vipInput.value; });
+      }
+      const unlockBtn = document.getElementById("unlockVipBtn");
+      if (unlockBtn) {
+        unlockBtn.addEventListener("click", () => {
+          if (vipInput) state.vipContact = vipInput.value.trim();
+          state.vipUnlocked = true;
+          saveVipRecord({
+            code: vip.code,
+            contact: state.vipContact,
+            charId: ch.id,
+            unlockedAt: new Date().toISOString()
+          });
+          copyText(
+            buildVipMessage(ch),
+            `Unlocked ${vip.code} & copied VIP message — paste into IG DM!`,
+            `已解鎖 ${vip.code} 並複製通知訊息，貼到 IG 私訊即可！`
+          );
+          renderQuiz();
+          renderCustomPet();
+        });
+      }
       return;
     }
 
@@ -1379,7 +1523,7 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
     root.innerHTML = `
       <div class="quiz-head">
         <div>
-          <div class="section-kicker">🐾 ${biInline("15-SECOND INTERACTIVE QUIZ", "15 秒互動測驗", " • ")}</div>
+          <div class="section-kicker">🐾 ${biInline("15-SECOND INTERACTIVE QUIZ • FREE 1080×1920 WALLPAPER", "15 秒互動測驗・完成免費領 1080×1920 手機桌布", " • ")}</div>
           <h2 class="section-title">${biInline("Which PawSoul Animal Are You?", "測你是哪隻靈魂毛孩？", " · ")}</h2>
         </div>
         <div class="quiz-step-pill">${state.qIndex + 1} / ${QUESTIONS.length}</div>
@@ -1405,7 +1549,7 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
         <div>
           ${state.qIndex > 0 ? `<button class="btn-back" type="button" id="quizBackBtn">← ${biInline("Back", "上一題", "/")}</button>` : ""}
         </div>
-        <div>${biInline("5 quick taps → instant 1080×1920 IG Story card!", "5 題快選 → 立即領取 1080×1920 專屬限動卡！", " · ")}</div>
+        <div>${biInline("5 quick taps → IG Story Card + Free Phone Wallpaper + VIP Code PAWSOULVIP!", "5 題快選 → 免費領 1080×1920 限動卡＋專屬手機桌布＋VIP 暗號 PAWSOULVIP！", " · ")}</div>
       </div>
     `;
 
@@ -1417,6 +1561,8 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
           state.qIndex += 1;
         } else {
           state.resultCharId = computeResult(state.answers);
+          state.customVibe = state.resultCharId;
+          renderCustomPet();
         }
         renderQuiz();
       });
@@ -1433,7 +1579,393 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
     }
   }
 
-  /* ================= RENDER TAB 2: COZY PICKS & STICKERS ================= */
+  /* ================= RENDER SECTION 2: CUSTOM PET PAWSOUL STAR ================= */
+  function buildCustomOrderBrief(){
+    const cp = CFG.customPetPack;
+    const packs = cp.packages || [];
+    const pack = packs.find(p => p.id === state.customPackId) || packs[0];
+    const opts = cp.options || {};
+    const sp = (opts.species || []).find(o => o.id === state.customSpecies) || { labelEn: "Dog", labelZh: "狗" };
+    const vb = (opts.vibes || []).find(o => o.id === state.customVibe) || { labelEn: "Shiba Drama Critic", labelZh: "Shiba 戲精吐槽" };
+    const oc = (opts.occasions || []).find(o => o.id === state.customOccasion) || { labelEn: "Daily Cute", labelZh: "日常炫娃" };
+    const petNameClean = state.customPetName.trim();
+    const vipTag = state.vipUnlocked ? `\n• VIP Code: ${CFG.vipWallpaperDrop.code}` : "";
+
+    if (state.lang === "en") {
+      return cp.orderTemplateEn
+        .replace("[PackName]", pack.nameEn)
+        .replace("[Price]", `${pack.priceTw} / ${pack.priceGlobal}`)
+        .replace("[Species]", sp.labelEn)
+        .replace("[PetName]", petNameClean ? ` (${petNameClean})` : "")
+        .replace("[Vibe]", vb.labelEn)
+        .replace("[Occasion]", oc.labelEn) + vipTag;
+    }
+    if (state.lang === "zh") {
+      return cp.orderTemplateZh
+        .replace("[PackName]", pack.nameZh)
+        .replace("[Price]", `${pack.priceTw} / ${pack.priceGlobal}`)
+        .replace("[Species]", sp.labelZh)
+        .replace("[PetName]", petNameClean ? `（${petNameClean}）` : "")
+        .replace("[Vibe]", vb.labelZh)
+        .replace("[Occasion]", oc.labelZh) + vipTag;
+    }
+    return `🐾 PawSoul Custom Pet Order｜客製毛孩主角預約單\n• Pack 方案: ${pack.nameEn} / ${pack.nameZh} (${pack.priceTw} · ${pack.priceGlobal})\n• Pet 毛孩: ${sp.labelEn} ${sp.labelZh}${petNameClean ? ` (${petNameClean})` : ""}\n• Vibe 風格: ${vb.labelEn} / ${vb.labelZh}\n• Occasion 主題: ${oc.labelEn} / ${oc.labelZh}${vipTag}\n📸 Ready to send 2–3 clear photos via DM to ${CFG.brand.handle}!`;
+  }
+
+  function renderCustomPet(){
+    const root = document.getElementById("customPetContainer");
+    const cp = CFG.customPetPack;
+    const opts = cp.options || {};
+    const contact = CFG.brand.contact;
+    const brief = buildCustomOrderBrief();
+
+    root.innerHTML = `
+      <div class="section-kicker">✨ ${biInline(cp.badgeEn, cp.badgeZh, " • ")}</div>
+      <h2 class="section-title">${biBlock(cp.headlineEn, cp.headlineZh)}</h2>
+      <p class="section-desc">${biBlock(cp.subheadlineEn, cp.subheadlineZh)}</p>
+
+      <div class="dual-pkg-grid">
+        ${(cp.packages || []).map(pkg => {
+          const active = pkg.id === state.customPackId;
+          return `<button class="select-card ${active ? "active" : ""}" type="button" data-custom-pack="${esc(pkg.id)}">
+            <div>
+              <div class="select-card-head">
+                <span class="pkg-badge" style="margin-bottom:0">${biInline(pkg.badgeEn, pkg.badgeZh, " · ")}</span>
+                <span class="select-indicator">${active ? "✓" : ""}</span>
+              </div>
+              <h3 class="pkg-name" style="margin-top:10px">${biBlock(pkg.nameEn, pkg.nameZh)}</h3>
+              <div class="pkg-price-box">
+                <span class="pkg-price-tw">${esc(pkg.priceTw)} <span style="font-size:14px;color:var(--text-2);font-weight:700">/ ${esc(pkg.priceGlobal)}</span></span>
+                <span class="pkg-price-global">${biInline(pkg.turnaroundEn, pkg.turnaroundZh, " · ")}</span>
+              </div>
+              <ul class="pkg-list">
+                ${(pkg.deliverablesEn || []).map((dEn, idx) => `
+                  <li><span class="pkg-check">✓</span><span>${biBlock(dEn, (pkg.deliverablesZh || [])[idx] || "")}</span></li>
+                `).join("")}
+              </ul>
+            </div>
+          </button>`;
+        }).join("")}
+      </div>
+
+      <div class="cfg-grid">
+        <div>
+          <div class="opt-group">
+            <span class="opt-group-label">1. ${biInline("Species", "毛孩種類", " · ")}</span>
+            <div class="chip-row">
+              ${(opts.species || []).map(o => `
+                <button class="chip-btn ${state.customSpecies === o.id ? "active" : ""}" type="button" data-custom-species="${esc(o.id)}">
+                  ${esc(o.emoji)} ${biInline(o.labelEn, o.labelZh, " ")}
+                </button>
+              `).join("")}
+            </div>
+          </div>
+
+          <div class="opt-group">
+            <span class="opt-group-label">2. ${biInline("PawSoul Vibe", "主角風格", " · ")}</span>
+            <div class="chip-row">
+              ${(opts.vibes || []).map(o => `
+                <button class="chip-btn ${state.customVibe === o.id ? "active" : ""}" type="button" data-custom-vibe="${esc(o.id)}">
+                  ${esc(o.emoji)} ${biInline(o.labelEn, o.labelZh, " / ")}
+                </button>
+              `).join("")}
+            </div>
+          </div>
+
+          <div class="opt-group">
+            <span class="opt-group-label">3. ${biInline("Occasion", "訂製場合", " · ")}</span>
+            <div class="chip-row">
+              ${(opts.occasions || []).map(o => `
+                <button class="chip-btn ${state.customOccasion === o.id ? "active" : ""}" type="button" data-custom-occasion="${esc(o.id)}">
+                  ${esc(o.emoji)} ${biInline(o.labelEn, o.labelZh, " ")}
+                </button>
+              `).join("")}
+            </div>
+          </div>
+
+          <div class="opt-group" style="margin-bottom:0">
+            <span class="opt-group-label">4. ${biInline("Pet Name (Optional)", "毛孩名字（選填）", " · ")}</span>
+            <input class="text-input" id="customPetNameInput" type="text" value="${esc(state.customPetName)}" placeholder="e.g. Mochi / 麻糬" style="width:100%">
+          </div>
+        </div>
+
+        <div class="brief-box">
+          <div style="font-size:12px;font-weight:800;color:var(--amber);letter-spacing:0.05em">
+            📋 ${biInline("LIVE ORDER BRIEF PREVIEW", "即時預約單預覽", " · ")}
+          </div>
+          <pre class="brief-pre" id="customOrderPreview">${esc(brief)}</pre>
+          <div style="display:flex;flex-direction:column;gap:8px">
+            <button class="btn-primary" type="button" id="copyCustomOrderBtn" style="width:100%">
+              <span>📋</span>
+              <span>${biInline(`Copy Order Brief & DM ${contact.instagramHandle}`, "複製預約單並私訊下單", "｜")}</span>
+            </button>
+            <div style="display:flex;flex-wrap:wrap;gap:8px">
+              <a class="btn-glass" href="${esc(contact.instagramDmUrl)}" target="_blank" rel="noopener noreferrer" style="flex:1 1 auto;font-size:12.5px">
+                💌 ${biInline(`Open IG DM ${contact.instagramHandle}`, `前往 IG 私訊 ${contact.instagramHandle}`, " / ")} ↗
+              </a>
+              ${contact.contactEmail ? `
+                <a class="btn-glass" href="mailto:${esc(contact.contactEmail)}?subject=${encodeURIComponent("Custom PawSoul Pet Order")}&body=${encodeURIComponent(brief)}" style="flex:1 1 auto;font-size:12.5px">
+                  ✉️ ${biInline("Email Order", "寄信預約", " / ")}
+                </a>
+              ` : ""}
+            </div>
+          </div>
+        </div>
+      </div>
+    `;
+
+    root.querySelectorAll("[data-custom-pack]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.customPackId = btn.getAttribute("data-custom-pack");
+        renderCustomPet();
+      });
+    });
+    root.querySelectorAll("[data-custom-species]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.customSpecies = btn.getAttribute("data-custom-species");
+        renderCustomPet();
+      });
+    });
+    root.querySelectorAll("[data-custom-vibe]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.customVibe = btn.getAttribute("data-custom-vibe");
+        renderCustomPet();
+      });
+    });
+    root.querySelectorAll("[data-custom-occasion]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.customOccasion = btn.getAttribute("data-custom-occasion");
+        renderCustomPet();
+      });
+    });
+
+    const nameInput = document.getElementById("customPetNameInput");
+    if (nameInput) {
+      nameInput.addEventListener("input", () => {
+        state.customPetName = nameInput.value;
+        const pre = document.getElementById("customOrderPreview");
+        if (pre) pre.textContent = buildCustomOrderBrief();
+      });
+    }
+
+    const copyBtn = document.getElementById("copyCustomOrderBtn");
+    if (copyBtn) {
+      copyBtn.addEventListener("click", () => {
+        copyText(
+          buildCustomOrderBrief(),
+          "Order brief copied! Tap Open IG DM to send 2–3 pet photos.",
+          "預約單已複製！點下方前往 IG 私訊並傳 2–3 張毛孩照片即可！"
+        );
+      });
+    }
+  }
+
+  /* ================= RENDER SECTION 3: B2B AI PET REELS STUDIO ================= */
+  function computeB2bSavings(plan, currency){
+    const bench = CFG.b2bStudio.traditionalAgencyBenchmark;
+    const isGlobal = currency === "global";
+    const agencyMonthly = isGlobal ? bench.globalMonthly : bench.twMonthly;
+    const periodMonths = Number(plan.periodMonths || 1);
+    const agencyEquivalent = Math.round(agencyMonthly * periodMonths);
+    const planPrice = isGlobal ? plan.priceGlobal : plan.priceTw;
+    const savings = Math.max(0, agencyEquivalent - planPrice);
+    const savingsPct = agencyEquivalent > 0 ? Math.round((savings / agencyEquivalent) * 100) : 0;
+    const costPerReel = plan.reelsCount > 0 ? Math.round(planPrice / plan.reelsCount) : 0;
+    const agencyPerReel = bench.typicalReelsPerMonth > 0 ? Math.round(agencyMonthly / bench.typicalReelsPerMonth) : 0;
+    const planBarPct = agencyEquivalent > 0 ? Math.max(14, Math.min(100, Math.round((planPrice / agencyEquivalent) * 100))) : 40;
+    return {
+      agencyMonthly,
+      agencyEquivalent,
+      planPrice,
+      savings,
+      savingsPct,
+      costPerReel,
+      agencyPerReel,
+      planBarPct,
+      periodMonths
+    };
+  }
+
+  function buildB2bSampleBrief(plan, calc){
+    const b2b = CFG.b2bStudio;
+    const cur = state.b2bCurrency;
+    const brandName = state.b2bBrandName.trim() || (state.lang === "en" ? "[Your Brand / Shop / Clinic]" : "[品牌／店家／動物醫院名稱]");
+    const priceStr = cur === "global" ? `${plan.priceGlobalDisplay} (${plan.priceTwDisplay})` : `${plan.priceTwDisplay} (${plan.priceGlobalDisplay})`;
+    const savStr = `${fmtMoney(calc.savings, cur)} (${calc.savingsPct}% saved vs ${cur === "global" ? b2b.traditionalAgencyBenchmark.globalDisplay : b2b.traditionalAgencyBenchmark.twDisplay})`;
+
+    if (state.lang === "zh") {
+      return b2b.briefTemplateZh
+        .replace("[BrandName]", brandName)
+        .replace("[PlanName]", `${plan.nameZh} (${plan.nameEn})`)
+        .replace("[Price]", priceStr)
+        .replace("[Reels]", String(plan.reelsCount))
+        .replace("[Stories]", String(plan.storiesCount))
+        .replace("[Savings]", savStr);
+    }
+    return b2b.briefTemplateEn
+      .replace("[BrandName]", brandName)
+      .replace("[PlanName]", `${plan.nameEn} / ${plan.nameZh}`)
+      .replace("[Price]", priceStr)
+      .replace("[Reels]", String(plan.reelsCount))
+      .replace("[Stories]", String(plan.storiesCount))
+      .replace("[Savings]", savStr);
+  }
+
+  function renderB2bStudio(){
+    const root = document.getElementById("b2bStudioContainer");
+    const b2b = CFG.b2bStudio;
+    const plans = b2b.plans || [];
+    const plan = plans.find(p => p.id === state.b2bPlanId) || plans[0];
+    const cur = state.b2bCurrency;
+    const bench = b2b.traditionalAgencyBenchmark;
+    const calc = computeB2bSavings(plan, cur);
+    const contact = CFG.brand.contact;
+    const brief = buildB2bSampleBrief(plan, calc);
+    const periodSuffixEn = calc.periodMonths < 1 ? " (14-day eq.)" : "/mo";
+    const periodSuffixZh = calc.periodMonths < 1 ? "（2 週等比）" : "/月";
+
+    root.innerHTML = `
+      <div class="studio-head">
+        <div>
+          <div class="section-kicker">🎬 ${biInline("B2B TURNKEY SHORT-VIDEO ENGINE", "B2B 寵物品牌短影音自動化代操引擎", " • ")}</div>
+          <h2 class="section-title">${biBlock(b2b.headlineEn, b2b.headlineZh)}</h2>
+          <p class="section-desc">${biBlock(b2b.subheadlineEn, b2b.subheadlineZh)}</p>
+        </div>
+        <div class="region-pills" role="group" aria-label="B2B currency toggle">
+          <button class="region-btn ${cur === "tw" ? "active" : ""}" type="button" data-b2b-currency="tw">🇹🇼 TW NT$</button>
+          <button class="region-btn ${cur === "global" ? "active" : ""}" type="button" data-b2b-currency="global">🌍 Global US$</button>
+        </div>
+      </div>
+
+      <div class="plan-grid-3">
+        ${plans.map(p => {
+          const active = p.id === plan.id;
+          const mainPrice = cur === "global" ? p.priceGlobalDisplay : p.priceTwDisplay;
+          const subPrice = cur === "global" ? p.priceTwDisplay : p.priceGlobalDisplay;
+          return `<button class="select-card ${active ? "active" : ""}" type="button" data-b2b-plan="${esc(p.id)}">
+            <div>
+              <div class="select-card-head">
+                <span class="pkg-badge" style="margin-bottom:0">${biInline(p.badgeEn, p.badgeZh, " · ")}</span>
+                <span class="select-indicator">${active ? "✓" : ""}</span>
+              </div>
+              <h3 class="pkg-name" style="margin-top:10px">${biBlock(p.nameEn, p.nameZh)}</h3>
+              <div class="pkg-price-box">
+                <span class="pkg-price-tw">${esc(mainPrice)}</span>
+                <span class="pkg-price-global">${esc(subPrice)} · ${p.reelsCount} Reels + ${p.storiesCount} Stories</span>
+              </div>
+              <ul class="pkg-list">
+                ${(p.deliverablesEn || []).map((dEn, idx) => `
+                  <li><span class="pkg-check">✓</span><span>${biBlock(dEn, (p.deliverablesZh || [])[idx] || "")}</span></li>
+                `).join("")}
+              </ul>
+            </div>
+          </button>`;
+        }).join("")}
+      </div>
+
+      <div class="calc-panel">
+        <div class="section-kicker" style="color:#9CE2BE">⚡ ${biInline("INTERACTIVE BUDGET SAVINGS CALCULATOR", "互動式成本節省＆產量試算機", " • ")}</div>
+        <div style="font-size:13.5px;color:var(--text-2)">
+          ${biBlock(
+            `Comparing ${plan.nameEn} against Traditional Agency Benchmark (${bench.twDisplay} / ${bench.globalDisplay})`,
+            `對比「${plan.nameZh}」與傳統攝影棚＋社群代操基準（${bench.twDisplay} / ${bench.globalDisplay}）`
+          )}
+        </div>
+
+        <div class="calc-bars">
+          <div>
+            <div class="calc-bar-head">
+              <span style="color:var(--text-2)">${biInline(bench.labelEn + periodSuffixEn, bench.labelZh + periodSuffixZh, " · ")}</span>
+              <span style="color:var(--text-2);font-variant-numeric:tabular-nums">${esc(fmtMoney(calc.agencyEquivalent, cur))}</span>
+            </div>
+            <div class="calc-track"><div class="calc-fill-muted" style="width:100%"></div></div>
+          </div>
+          <div>
+            <div class="calc-bar-head">
+              <span style="color:var(--amber)">PawSoul AI Studio — ${biInline(plan.nameEn, plan.nameZh, " · ")}</span>
+              <span style="color:var(--gold);font-variant-numeric:tabular-nums">${esc(cur === "global" ? plan.priceGlobalDisplay : plan.priceTwDisplay)}</span>
+            </div>
+            <div class="calc-track"><div class="calc-fill-hero" style="width:${calc.planBarPct}%"></div></div>
+          </div>
+        </div>
+
+        <div class="calc-metrics">
+          <div class="calc-tile">
+            <div class="calc-tile-val sage">${esc(fmtMoney(calc.savings, cur))}</div>
+            <div class="calc-tile-lbl">${biBlock(`Est. Savings (${calc.savingsPct}% less)`, `預估現省（省 ${calc.savingsPct}%）`)}</div>
+          </div>
+          <div class="calc-tile">
+            <div class="calc-tile-val">${esc(fmtMoney(calc.costPerReel, cur))}</div>
+            <div class="calc-tile-lbl">${biBlock(`Per Reel (vs ~${fmtMoney(calc.agencyPerReel, cur)})`, `單支短劇成本（傳統約 ${fmtMoney(calc.agencyPerReel, cur)}）`)}</div>
+          </div>
+          <div class="calc-tile">
+            <div class="calc-tile-val">${plan.reelsCount}R + ${plan.storiesCount}S</div>
+            <div class="calc-tile-lbl">${biBlock(`${plan.reelsCount} Reels + ${plan.storiesCount} Stories`, `${plan.reelsCount} 支 Reels＋${plan.storiesCount} 組限動`)}</div>
+          </div>
+          <div class="calc-tile">
+            <div class="calc-tile-val" style="color:var(--amber)">48h</div>
+            <div class="calc-tile-lbl">${biBlock("Custom Brand Sample Brief", "48 小時試做提案回饋")}</div>
+          </div>
+        </div>
+
+        <div class="vip-row" style="margin-top:0;margin-bottom:10px">
+          <input class="text-input" id="b2bBrandInput" type="text" value="${esc(state.b2bBrandName)}" placeholder="Your Brand / Pet Shop / Clinic Name (optional)｜輸入品牌／寵物店／動物醫院名稱（選填）" aria-label="Brand or store name for B2B sample brief">
+        </div>
+        <pre class="brief-pre" id="b2bBriefPreview">${esc(brief)}</pre>
+
+        <div style="display:flex;flex-wrap:wrap;gap:9px">
+          <button class="btn-primary" type="button" id="copyB2bBriefBtn">
+            <span>📋</span>
+            <span>${biInline("Copy 48h Brand Sample Brief & DM/Email", "複製 48 小時試做需求", "｜")}</span>
+          </button>
+          <a class="btn-glass" href="${esc(contact.instagramDmUrl)}" target="_blank" rel="noopener noreferrer">
+            💌 ${biInline(`DM ${contact.instagramHandle}`, `IG 私訊 ${contact.instagramHandle}`, " / ")} ↗
+          </a>
+          ${contact.contactEmail ? `
+            <a class="btn-glass" href="mailto:${esc(contact.contactEmail)}?subject=${encodeURIComponent("48h Brand Sample Brief: " + plan.nameEn)}&body=${encodeURIComponent(brief)}">
+              ✉️ ${esc(contact.contactEmail)}
+            </a>
+          ` : ""}
+        </div>
+      </div>
+    `;
+
+    root.querySelectorAll("[data-b2b-currency]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.b2bCurrency = btn.getAttribute("data-b2b-currency");
+        renderB2bStudio();
+      });
+    });
+
+    root.querySelectorAll("[data-b2b-plan]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.b2bPlanId = btn.getAttribute("data-b2b-plan");
+        renderB2bStudio();
+      });
+    });
+
+    const brandInput = document.getElementById("b2bBrandInput");
+    if (brandInput) {
+      brandInput.addEventListener("input", () => {
+        state.b2bBrandName = brandInput.value;
+        const pre = document.getElementById("b2bBriefPreview");
+        if (pre) pre.textContent = buildB2bSampleBrief(plan, calc);
+      });
+    }
+
+    const copyBtn = document.getElementById("copyB2bBriefBtn");
+    if (copyBtn) {
+      copyBtn.addEventListener("click", () => {
+        copyText(
+          buildB2bSampleBrief(plan, calc),
+          "48h Brand Sample Brief copied — paste into IG DM or Email!",
+          "48 小時試做需求已複製，直接貼上 IG 私訊或 Email 即可！"
+        );
+      });
+    }
+  }
+
+  /* ================= RENDER SECTION 4: SHOP & STICKERS ================= */
   function renderPicks(){
     const root = document.getElementById("picksContainer");
     const st = CFG.lineStickerPack;
@@ -1511,7 +2043,7 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
     });
   }
 
-  /* ================= RENDER TAB 3: SPONSOR & B2B MEDIA KIT ================= */
+  /* ================= RENDER SECTION 5: SPONSOR & CREATOR MEDIA KIT ================= */
   function renderMediaKit(){
     const root = document.getElementById("mediaKitContainer");
     const mk = CFG.mediaKit;
@@ -1519,7 +2051,7 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
 
     root.innerHTML = `
       <div class="card" style="margin-bottom:18px">
-        <div class="section-kicker">💼 ${biInline("SPONSOR & B2B MEDIA KIT", "品牌業配合作＆B2B 短影音代操提案", " • ")}</div>
+        <div class="section-kicker">💼 ${biInline("SPONSOR & CREATOR MEDIA KIT", "品牌業配合作＆創作者數據介紹", " • ")}</div>
         <h2 class="section-title">${biBlock(mk.headlineEn, mk.headlineZh)}</h2>
         <p class="section-desc">${biBlock(mk.subheadlineEn, mk.subheadlineZh)}</p>
 
@@ -1561,9 +2093,9 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
         </div>
       </div>
 
-      <div style="margin-bottom:14px">
-        <div class="section-kicker">📋 ${biInline("TRANSPARENT PACKAGES", "透明合作方案報價", " • ")}</div>
-        <h3 class="section-title">${biInline("Collaboration & B2B Engine Tiers", "品牌推廣與自動化代操方案", " · ")}</h3>
+      <div style="margin-bottom:12px">
+        <div class="section-kicker">📋 ${biInline("TRANSPARENT SPONSOR PACKAGES", "透明業配與專案報價", " • ")}</div>
+        <h3 class="section-title">${biInline("Creator Collaboration Tiers", "品牌合作與置入方案", " · ")}</h3>
       </div>
 
       <div class="pkg-grid">
@@ -1578,10 +2110,7 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
               </div>
               <ul class="pkg-list">
                 ${(pkg.deliverablesEn || []).map((dEn, idx) => `
-                  <li>
-                    <span class="pkg-check">✓</span>
-                    <span>${biBlock(dEn, (pkg.deliverablesZh || [])[idx] || "")}</span>
-                  </li>
+                  <li><span class="pkg-check">✓</span><span>${biBlock(dEn, (pkg.deliverablesZh || [])[idx] || "")}</span></li>
                 `).join("")}
               </ul>
             </div>
@@ -1641,21 +2170,11 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
     }
   }
 
-  /* ================= TAB & LANGUAGE CONTROLS ================= */
-  function setTab(tabId, updateHash){
-    if (!["quiz","picks","mediakit"].includes(tabId)) tabId = "quiz";
-    state.tab = tabId;
-    document.querySelectorAll(".tab-btn").forEach(btn => {
-      const active = btn.getAttribute("data-tab") === tabId;
-      btn.classList.toggle("active", active);
-      btn.setAttribute("aria-selected", active ? "true" : "false");
+  /* ================= NAVIGATION & LANGUAGE CONTROLS ================= */
+  function setActiveNav(secId){
+    document.querySelectorAll(".anchor-pill").forEach(pill => {
+      pill.classList.toggle("active", pill.getAttribute("data-nav") === secId);
     });
-    document.querySelectorAll(".tab-panel").forEach(panel => {
-      panel.classList.toggle("active", panel.id === `panel-${tabId}`);
-    });
-    if (updateHash) {
-      try { history.replaceState(null, "", `#${tabId}`); } catch(e) {}
-    }
   }
 
   function setLang(mode){
@@ -1665,36 +2184,45 @@ html[data-mode="en"] .t-sub-zh{display:none!important}
     document.querySelectorAll("[data-set-lang]").forEach(btn => {
       btn.classList.toggle("active", btn.getAttribute("data-set-lang") === mode);
     });
+    // Refresh live brief previews to match chosen language
+    const cPre = document.getElementById("customOrderPreview");
+    if (cPre) cPre.textContent = buildCustomOrderBrief();
+    renderB2bStudio();
   }
 
-  function bindJumpButtons(scope){
-    (scope || document).querySelectorAll("[data-jump-tab]").forEach(btn => {
-      btn.addEventListener("click", () => {
-        const target = btn.getAttribute("data-jump-tab");
-        setTab(target, true);
-        const nav = document.querySelector(".tabs-wrap");
-        if (nav) nav.scrollIntoView({ behavior: "smooth", block: "start" });
-      });
-    });
-  }
-
-  /* ================= INIT ================= */
   document.querySelectorAll("[data-set-lang]").forEach(btn => {
     btn.addEventListener("click", () => setLang(btn.getAttribute("data-set-lang")));
   });
-  document.querySelectorAll(".tab-btn").forEach(btn => {
-    btn.addEventListener("click", () => setTab(btn.getAttribute("data-tab"), true));
+  document.querySelectorAll(".anchor-pill").forEach(pill => {
+    pill.addEventListener("click", () => setActiveNav(pill.getAttribute("data-nav")));
   });
-  bindJumpButtons(document);
 
   renderHeroCast();
   renderQuiz();
+  renderCustomPet();
+  renderB2bStudio();
   renderPicks();
   renderMediaKit();
 
+  // Scroll spy for sticky anchor pills
+  if ("IntersectionObserver" in window) {
+    const sections = ["quiz","custom-pet","b2b-studio","shop","mediakit"]
+      .map(id => document.getElementById(id)).filter(Boolean);
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(ent => {
+        if (ent.isIntersecting) setActiveNav(ent.target.id);
+      });
+    }, { rootMargin: "-25% 0px -60% 0px", threshold: 0.01 });
+    sections.forEach(s => io.observe(s));
+  }
+
+  // Handle initial deep-link hash (including legacy #picks -> #shop)
   const initialHash = (window.location.hash || "").replace("#", "").toLowerCase();
-  if (["quiz","picks","mediakit"].includes(initialHash)) {
-    setTab(initialHash, false);
+  const mappedHash = initialHash === "picks" ? "shop" : initialHash;
+  if (["quiz","custom-pet","b2b-studio","shop","mediakit"].includes(mappedHash)) {
+    setActiveNav(mappedHash);
+    const targetEl = document.getElementById(mappedHash);
+    if (targetEl) setTimeout(() => targetEl.scrollIntoView({ behavior: "auto", block: "start" }), 40);
   }
 })();
 </script>
